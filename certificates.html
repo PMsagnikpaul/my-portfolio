@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1220">
+  <meta name="description" content="Certificates and credentials of Sagnik Paul — courses, learning achievements and event participation.">
+  <title>Sagnik Paul | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b1220; --surface: #121d30; --surface-2: #17243a;
+      --border: rgba(137, 164, 199, .19); --border-strong: rgba(105, 238, 208, .42);
+      --text: #edf3fb; --muted: #98a8bd; --accent: #68e8cb; --accent-2: #4dcab7;
+      --shadow: 0 22px 65px rgba(0,0,0,.28);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; min-height: 100vh; color: var(--text);
+      background:
+        radial-gradient(ellipse at 12% 0%, rgba(63, 126, 151, .13), transparent 34%),
+        radial-gradient(ellipse at 95% 24%, rgba(57, 100, 139, .10), transparent 28%),
+        var(--bg);
+      font-family: Inter, system-ui, sans-serif;
+    }
+    a { color: inherit; text-decoration: none; }
+    .topbar {
+      position: sticky; top: 0; z-index: 50; height: 76px;
+      background: rgba(8, 14, 25, .88); backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      width: min(1600px, calc(100% - 7vw)); height: 100%; margin: auto;
+      display: flex; align-items: center; justify-content: space-between; gap: 24px;
+    }
+    .brand { display: inline-flex; align-items: center; gap: 12px; font-weight: 800; letter-spacing: .08em; }
+    .brand-mark {
+      width: 39px; height: 39px; display: grid; place-items: center;
+      border: 1px solid var(--accent); color: var(--accent); border-radius: 12px;
+      font-size: 19px; box-shadow: inset 0 0 18px rgba(104,232,203,.08);
+    }
+    .brand-name span { color: var(--accent); }
+    .nav-links { display: flex; align-items: center; gap: 30px; color: var(--muted); font-size: 13px; font-weight: 600; }
+    .nav-links a { transition: color .2s ease; }
+    .nav-links a:hover { color: var(--accent); }
+    .back-link { color: var(--accent) !important; }
+    .page-wrap { width: min(1600px, calc(100% - 7vw)); margin: 0 auto; padding: 76px 0 100px; }
+    .hero { max-width: 860px; margin-bottom: 42px; animation: rise .7s both; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 10px; color: var(--accent);
+      font: 700 11px/1.4 "Space Mono", monospace; letter-spacing: .17em; text-transform: uppercase;
+    }
+    .eyebrow::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 6px rgba(104,232,203,.12); }
+    h1 { margin: 16px 0 14px; font-size: clamp(42px, 6vw, 76px); line-height: .98; letter-spacing: -.065em; font-weight: 800; }
+    h1 span { background: linear-gradient(100deg, #68e8cb, #5b9ad9 75%, #7b83f5); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .intro { max-width: 690px; margin: 0; color: var(--muted); font-size: 16px; line-height: 1.8; }
+    .stats { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 25px; }
+    .stat {
+      padding: 10px 14px; border: 1px solid var(--border); border-radius: 11px;
+      background: rgba(19,31,50,.68); color: var(--muted); font-size: 12px;
+    }
+    .stat strong { color: var(--text); margin-right: 5px; font-family: "Space Mono", monospace; }
+    .filter-shell {
+      display: flex; align-items: center; justify-content: space-between; gap: 18px;
+      padding: 9px; margin-bottom: 28px; border: 1px solid var(--border);
+      border-radius: 16px; background: rgba(17,28,46,.82); box-shadow: var(--shadow);
+    }
+    .tabs { display: flex; gap: 8px; flex: 1; }
+    .tab {
+      appearance: none; border: 1px solid transparent; background: transparent; color: var(--muted);
+      border-radius: 11px; padding: 14px 22px; font: 700 13px Inter, sans-serif;
+      cursor: pointer; transition: .25s ease; display: flex; align-items: center; gap: 10px;
+    }
+    .tab:hover { color: var(--text); background: rgba(255,255,255,.035); }
+    .tab.active {
+      color: #071b1a; background: var(--accent); border-color: var(--accent);
+      box-shadow: 0 8px 24px rgba(104,232,203,.14);
+    }
+    .tab-count {
+      min-width: 24px; padding: 3px 6px; border-radius: 20px; text-align: center;
+      background: rgba(255,255,255,.10); font: 700 10px "Space Mono", monospace;
+    }
+    .active .tab-count { background: rgba(5,35,31,.13); }
+    .filter-note { color: var(--muted); font: 10px "Space Mono", monospace; letter-spacing: .08em; padding: 0 12px; white-space: nowrap; }
+    .section-head { display:flex; justify-content:space-between; align-items:end; gap:20px; margin: 0 0 17px; }
+    .section-head h2 { margin:0; font-size:20px; letter-spacing:-.03em; }
+    .section-head p { margin:6px 0 0; color:var(--muted); font-size:12px; }
+    .result-count { color:var(--muted); font:11px "Space Mono", monospace; }
+    .certificate-grid {
+      display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 18px;
+    }
+    .certificate-card {
+      min-width: 0; overflow: hidden; border-radius: 15px; border: 1px solid var(--border);
+      background: linear-gradient(145deg, rgba(24,38,60,.96), rgba(15,25,42,.96));
+      box-shadow: 0 10px 30px rgba(0,0,0,.12); opacity: 0; transform: translateY(16px);
+      animation: cardIn .48s ease forwards; transition: border-color .25s, transform .25s, box-shadow .25s;
+    }
+    .certificate-card:hover { transform: translateY(-5px); border-color: var(--border-strong); box-shadow: 0 18px 38px rgba(0,0,0,.24); }
+    .certificate-preview {
+      position: relative; display: grid; place-items: center; width: 100%; height: 174px;
+      padding: 12px; overflow: hidden; cursor: zoom-in;
+      background:
+        radial-gradient(circle at 50% 50%, rgba(104,232,203,.07), transparent 58%),
+        #0e1929; border-bottom: 1px solid var(--border);
+    }
+    .certificate-preview img {
+      width: 100%; height: 100%; object-fit: contain; display: block;
+      filter: drop-shadow(0 7px 10px rgba(0,0,0,.23)); transition: transform .35s ease;
+    }
+    .certificate-card:hover .certificate-preview img { transform: scale(1.035); }
+    .zoom-hint {
+      position: absolute; right: 10px; bottom: 10px; width: 28px; height: 28px;
+      display: grid; place-items: center; border: 1px solid rgba(255,255,255,.18);
+      border-radius: 8px; color: var(--accent); background: rgba(6,13,24,.72);
+      opacity: 0; transform: translateY(4px); transition: .2s;
+    }
+    .certificate-card:hover .zoom-hint { opacity: 1; transform: translateY(0); }
+    .card-copy { padding: 14px 15px 16px; min-height: 111px; }
+    .card-kind { color: var(--accent); font: 700 9px "Space Mono", monospace; letter-spacing: .12em; text-transform: uppercase; }
+    .card-copy h3 { margin: 8px 0 7px; font-size: 13px; line-height: 1.45; letter-spacing: -.015em; }
+    .issuer { color: var(--muted); font-size: 11px; line-height: 1.5; }
+    .empty-state { display:none; text-align:center; padding:70px 20px; border:1px dashed var(--border); border-radius:16px; color:var(--muted); }
+    .footer-note { margin-top: 34px; color: #71839c; font-size: 11px; line-height: 1.7; text-align: center; }
+    .lightbox {
+      position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center;
+      padding: 64px 28px 28px; background: rgba(3,7,14,.94); backdrop-filter: blur(14px);
+      opacity: 0; visibility: hidden; transition: opacity .25s, visibility .25s;
+    }
+    .lightbox.open { opacity: 1; visibility: visible; }
+    .lightbox img {
+      max-width: min(94vw, 1500px); max-height: calc(100vh - 110px); object-fit: contain;
+      border-radius: 5px; box-shadow: 0 24px 90px rgba(0,0,0,.55);
+      transform: scale(.97); transition: transform .28s ease;
+    }
+    .lightbox.open img { transform: scale(1); }
+    .lightbox-close {
+      position: absolute; top: 20px; right: 24px; width: 46px; height: 46px;
+      border-radius: 50%; border: 1px solid rgba(255,255,255,.25); background: rgba(255,255,255,.08);
+      color: white; font-size: 28px; line-height: 1; cursor: pointer; transition: .2s;
+    }
+    .lightbox-close:hover { color:#081b19; background:var(--accent); border-color:var(--accent); transform:rotate(90deg); }
+    .lightbox-caption { position:absolute; left:20px; right:20px; bottom:16px; text-align:center; color:#c5d0df; font-size:12px; }
+    @keyframes rise { from { opacity:0; transform:translateY(18px); } to { opacity:1; transform:translateY(0); } }
+    @keyframes cardIn { to { opacity:1; transform:translateY(0); } }
+    @media (max-width: 1350px) { .certificate-grid { grid-template-columns: repeat(4,minmax(0,1fr)); } }
+    @media (max-width: 1050px) { .certificate-grid { grid-template-columns: repeat(3,minmax(0,1fr)); } .page-wrap,.nav-inner { width:min(100% - 40px, 1200px); } }
+    @media (max-width: 720px) {
+      .topbar { height:66px; } .nav-links { gap:14px; font-size:12px; }
+      .nav-links a:not(.back-link) { display:none; }
+      .page-wrap { padding-top:52px; }
+      .filter-shell { align-items:stretch; flex-direction:column; }
+      .tabs { width:100%; } .tab { flex:1; justify-content:center; padding:12px 8px; font-size:11px; }
+      .filter-note { text-align:center; }
+      .certificate-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap:12px; }
+      .certificate-preview { height:145px; padding:8px; }
+      .card-copy { padding:12px; min-height:112px; }
+      .card-copy h3 { font-size:12px; }
+    }
+    @media (max-width: 420px) {
+      .certificate-grid { grid-template-columns:1fr; }
+      .certificate-preview { height:210px; }
+      .brand-name { font-size:13px; }
+      .nav-inner,.page-wrap { width:calc(100% - 28px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *,*::before,*::after { scroll-behavior:auto !important; animation-duration:.01ms !important; transition-duration:.01ms !important; }
+    }
+  
+/* Unified portfolio navigation */
+.portfolio-navbar{background:rgba(8,14,25,.88)!important;backdrop-filter:blur(18px);border-bottom:1px solid var(--line,rgba(137,164,199,.19));padding:11px 0;z-index:100}
+.portfolio-navbar .navbar-brand{font-family:Manrope,Inter,sans-serif;font-weight:800;letter-spacing:.1em;color:var(--text,#edf3fb)!important;font-size:1rem}
+.portfolio-navbar .brand-mark{display:inline-grid;place-items:center;width:32px;height:32px;border:1px solid var(--accent,#68e8cb);border-radius:9px;margin-right:8px;color:var(--accent,#68e8cb);font-size:1.05rem}
+.portfolio-navbar .accent{color:var(--accent,#68e8cb)}
+.portfolio-navbar .nav-link{display:flex;align-items:center;gap:4px;color:var(--muted,#98a8bd)!important;font:700 12px Manrope,Inter,sans-serif;padding:10px 12px!important;border-radius:8px;transition:color .2s,background .2s}
+.portfolio-navbar .nav-link:hover,.portfolio-navbar .nav-link.active{color:var(--accent,#68e8cb)!important;background:rgba(104,232,203,.07)}
+.portfolio-navbar .theme-toggle{border:1px solid var(--line,rgba(137,164,199,.19));background:var(--panel,#121b2d);color:var(--accent,#68e8cb);width:37px;height:37px;border-radius:50%}
+.portfolio-navbar .navbar-toggler{color:var(--text,#edf3fb);border-color:var(--line,rgba(137,164,199,.19))}
+.portfolio-navbar .navbar-toggler:focus{box-shadow:none}
+.portfolio-navbar .dropdown-menu{background:var(--panel,#121b2d);border:1px solid var(--line,rgba(137,164,199,.19));box-shadow:0 14px 35px rgba(0,0,0,.25)}
+.portfolio-navbar .dropdown-item{color:var(--text,#edf3fb);font-size:12px;padding:9px 14px}
+.portfolio-navbar .dropdown-item:hover{background:rgba(104,232,203,.1);color:var(--accent,#68e8cb)}
+@media(max-width:991.98px){.portfolio-navbar .navbar-collapse{padding:12px 0 8px}.portfolio-navbar .navbar-nav{align-items:stretch!important}.portfolio-navbar .nav-link{padding:10px 12px!important}.portfolio-navbar .nav-item{margin:2px 0!important}.portfolio-navbar .nav-cta{display:inline-block;margin:5px 0}}
+
+body{padding-top:76px}
+@media(max-width:620px){body{padding-top:66px}}
+</style>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+<style>
+
+/* ================================================================
+   PORTFOLIO DESIGN SYSTEM COMPATIBILITY LAYER
+   Shared visual language: Manrope + DM Mono, midnight navy, mint.
+   ================================================================ */
+:root {
+  --bg:#090d18; --bg2:#0e1423; --panel:#121b2d; --surface:#121b2d;
+  --surface-2:#17243a; --text:#f2f5fb; --muted:#9aa7bc;
+  --line:rgba(151,174,211,.16); --border:rgba(151,174,211,.16);
+  --accent:#75f0d0; --accent2:#8b8cff; --strong:rgba(117,240,208,.42);
+  --shadow:0 24px 70px rgba(0,0,0,.26);
+}
+html[data-theme="light"] {
+  --bg:#f6f8fc; --bg2:#edf1f8; --panel:#fff; --surface:#fff;
+  --surface-2:#f4f7fb; --text:#101827; --muted:#59677d;
+  --line:rgba(35,55,85,.14); --border:rgba(35,55,85,.14);
+  --accent:#087f72; --accent2:#595bdc; --strong:rgba(8,127,114,.35);
+  --shadow:0 24px 60px rgba(31,52,87,.10);
+}
+html,body { min-height:100%; }
+body { font-family:'Manrope',sans-serif!important; color:var(--text)!important;
+  background:radial-gradient(ellipse at 12% 0%,rgba(63,126,151,.11),transparent 34%),
+             radial-gradient(ellipse at 95% 24%,rgba(57,100,139,.08),transparent 28%),var(--bg)!important;
+  transition:background .35s ease,color .35s ease; }
+body,a,button,input { font-family:'Manrope',sans-serif; }
+.eyebrow,.section-kicker,.section-count,.category-label,.project-number,
+.visual-label,.stack span,.footer,.stat strong,.filter-note {
+  font-family:'DM Mono',monospace!important;
+}
+.page-wrap { width:min(1600px,calc(100% - 7vw)); margin:0 auto; padding:74px 0 100px; }
+.hero h1,.page-wrap h1,.page-wrap h2,.page-wrap h3 { color:var(--text); }
+.hero h1 { font-family:'Manrope',sans-serif; font-weight:800; }
+.intro,.section-heading p,.description,.card-copy p { color:var(--muted); }
+/* The same fixed navigation used by index.html and competitions.html. */
+.portfolio-navbar { background:color-mix(in srgb,var(--bg) 88%,transparent)!important;
+  backdrop-filter:blur(18px); border-bottom:1px solid var(--line); padding:11px 0!important; z-index:1000; }
+.portfolio-navbar .container { width:min(1600px,calc(100% - 7vw)); max-width:none; padding-left:0; padding-right:0; }
+.portfolio-navbar .navbar-brand { color:var(--text)!important; font:800 1rem 'Manrope',sans-serif; letter-spacing:.1em; }
+.portfolio-navbar .brand-mark { width:32px;height:32px;display:inline-grid;place-items:center;border:1px solid var(--accent);border-radius:9px;margin-right:8px;color:var(--accent);font-size:1.05rem; }
+.portfolio-navbar .accent { color:var(--accent); }
+.portfolio-navbar .nav-link { display:flex;align-items:center;gap:4px;color:var(--muted)!important;
+  font:700 12px 'Manrope',sans-serif;padding:10px 12px!important;border-radius:8px;transition:color .2s,background .2s; }
+.portfolio-navbar .nav-link:hover,.portfolio-navbar .nav-link.active { color:var(--accent)!important;background:color-mix(in srgb,var(--accent) 9%,transparent); }
+.portfolio-navbar .theme-toggle { width:39px;height:39px;border:1px solid var(--line);border-radius:50%;background:var(--panel);color:var(--accent);display:grid;place-items:center; }
+.portfolio-navbar .theme-toggle:hover { border-color:var(--accent);box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 10%,transparent); }
+.portfolio-navbar .nav-cta,.portfolio-navbar .btn-accent { display:inline-flex;align-items:center;justify-content:center;
+  padding:11px 17px!important;border:1px solid var(--accent)!important;border-radius:9px!important;
+  background:var(--accent)!important;color:#07131a!important;font:800 12px 'Manrope',sans-serif!important;
+  box-shadow:0 8px 28px color-mix(in srgb,var(--accent) 20%,transparent); }
+.portfolio-navbar .nav-cta:hover { background:var(--text)!important;border-color:var(--text)!important;color:var(--bg)!important; }
+.portfolio-navbar .navbar-toggler { color:var(--text);border:1px solid var(--line);padding:7px 10px; }
+.portfolio-navbar .navbar-toggler:focus { box-shadow:none; }
+.portfolio-navbar .dropdown-menu { background:var(--panel);border:1px solid var(--line); }
+.portfolio-navbar .dropdown-item { color:var(--text);font-size:12px; }
+.portfolio-navbar .dropdown-item:hover { background:color-mix(in srgb,var(--accent) 12%,var(--panel));color:var(--accent); }
+body { padding-top:76px!important; }
+/* Project cards: consistent inset spacing, readable text and balanced controls. */
+.project-card { background:linear-gradient(145deg,color-mix(in srgb,var(--panel) 96%,#203754),var(--panel))!important;
+  border:1px solid var(--line)!important; border-radius:16px; }
+.project-card>.card-body { display:flex;flex-direction:column;flex:1;min-width:0;padding:22px 21px 20px!important;gap:0; }
+.project-card .card-topline { margin:0 0 12px; }
+.project-card .project-title { color:var(--text)!important;font:800 16px/1.4 'Manrope',sans-serif;margin:0 0 13px; }
+.project-card .stack { gap:7px;margin:0 0 15px; }
+.project-card .stack span { background:color-mix(in srgb,var(--bg) 48%,transparent);color:var(--muted);border-color:var(--line);font-size:10px;padding:6px 8px; }
+.project-card .description { color:var(--muted)!important;font:500 12px/1.75 'Manrope',sans-serif;margin:0 0 20px; }
+.project-card .card-actions { display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:auto; }
+.project-card .action-btn { min-height:40px;padding:9px 10px;border:1px solid var(--line);border-radius:9px;color:var(--text);font:800 11px 'Manrope',sans-serif;text-decoration:none; }
+.project-card .action-btn.live { color:var(--accent);border-color:color-mix(in srgb,var(--accent) 42%,var(--line)); }
+.project-card .action-btn:hover { background:color-mix(in srgb,var(--accent) 9%,var(--panel));border-color:var(--accent); }
+.project-card .category-label { color:var(--accent);font-size:10px; }
+.project-card .project-number { color:var(--muted); }
+/* Certificate cards keep their original image/gallery functionality. */
+.certificate-card { background:linear-gradient(145deg,color-mix(in srgb,var(--panel) 97%,#203754),var(--panel))!important;
+  border:1px solid var(--line)!important;border-radius:16px; }
+.certificate-card .card-copy { padding:17px 17px 19px!important; }
+.certificate-card .card-copy h3 { color:var(--text)!important;font:800 14px/1.5 'Manrope',sans-serif; }
+.certificate-card .card-copy p,.certificate-card .card-copy small { color:var(--muted)!important;font-family:'Manrope',sans-serif; }
+.certificate-card .certificate-preview { background:var(--bg2); }
+.section-head h2,.section-heading h2,#collectionTitle { color:var(--text)!important;font-family:'Manrope',sans-serif;font-weight:800; }
+/* Theme-aware toolbar and filters. */
+.toolbar,.filter-shell { background:color-mix(in srgb,var(--panel) 92%,transparent)!important;border-color:var(--line)!important;box-shadow:var(--shadow); }
+.filter-btn,.tab { color:var(--muted);font-family:'Manrope',sans-serif; }
+.filter-btn.active,.tab.active { background:var(--accent)!important;border-color:var(--accent)!important;color:#07131a!important; }
+.meta-chip,.stat { background:color-mix(in srgb,var(--panel) 85%,transparent)!important;border-color:var(--line)!important;color:var(--muted); }
+[data-theme="light"] .portfolio-navbar { background:rgba(246,248,252,.9)!important; }
+[data-theme="light"] .project-card { background:linear-gradient(145deg,#fff,#f3f7fb)!important; }
+[data-theme="light"] .project-card .stack span { background:#f1f5fa;color:#536176; }
+[data-theme="light"] .certificate-card { background:#fff!important; }
+[data-theme="light"] .certificate-card .certificate-preview { background:#eef3f8; }
+@media(max-width:991.98px) {
+  .portfolio-navbar .container { width:calc(100% - 32px); }
+  .portfolio-navbar .navbar-collapse { padding:12px 0 8px; }
+  .portfolio-navbar .navbar-nav { align-items:stretch!important; }
+  .portfolio-navbar .nav-link { padding:10px 12px!important; }
+  .portfolio-navbar .nav-item { margin:2px 0!important; }
+  .portfolio-navbar .nav-cta { display:inline-flex;margin:5px 0; }
+}
+@media(max-width:720px) {
+  .page-wrap { width:calc(100% - 30px);padding-top:48px; }
+  .project-card>.card-body { padding:16px!important; }
+}
+
+</style>
+</head>
+<body>
+  
+<nav class="navbar navbar-expand-lg fixed-top portfolio-navbar">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><span class="brand-mark">S</span> SAG<span class="accent">NIK</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#portfolioNav" aria-controls="portfolioNav" aria-expanded="false" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
+    <div class="collapse navbar-collapse" id="portfolioNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+        <li class="nav-item"><a class="nav-link" href="index.html"><i class="fa-solid fa-house me-1"></i>Home</a></li><li class="nav-item"><a class="nav-link" href="competitions.html"><i class="fa-solid fa-trophy me-1"></i>Competitions</a></li><li class="nav-item"><a class="nav-link active" href="certificates.html" aria-current="page"><i class="fa-solid fa-certificate me-1"></i>Certificates</a></li><li class="nav-item"><a class="nav-link" href="projects.html"><i class="fa-solid fa-code me-1"></i>Projects</a></li>
+        
+          <li class="nav-item dropdown section-menu-mobile d-lg-none">
+            <a class="nav-link dropdown-toggle" href="#" id="sectionMenuToggle" role="button" data-bs-toggle="dropdown" aria-expanded="false">Page sections</a>
+            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="sectionMenuToggle">
+              <li><a class="dropdown-item" href="index.html#about">About</a></li>
+              <li><a class="dropdown-item" href="index.html#education">Education</a></li>
+              <li><a class="dropdown-item" href="index.html#skills">Skills</a></li>
+              <li><a class="dropdown-item" href="index.html#experience">Experience</a></li>
+              <li><a class="dropdown-item" href="index.html#research">Research</a></li>
+              <li><a class="dropdown-item" href="index.html#credentials">Milestones & Certificates</a></li>
+              <li><a class="dropdown-item" href="index.html#contact">Contact</a></li>
+            </ul>
+          </li>
+        <li class="nav-item ms-lg-1"><button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle light and dark mode"><i class="fa-solid fa-sun"></i></button></li>
+        <li class="nav-item ms-lg-1"><a class="btn btn-sm btn-accent nav-cta" href="assets/Sagnik_Paul_CV.pdf" target="_blank" rel="noopener">My CV <i class="fa-solid fa-arrow-up-right-from-square ms-1"></i></a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  <main class="page-wrap">
+    <section class="hero">
+      <div class="eyebrow">Learning · Growth · Recognition</div>
+      <h1>My <span>certificates.</span></h1>
+      <p class="intro">A collection of courses, learning milestones and event participation certificates — each one marking a new skill, experience or step forward.</p>
+      <div class="stats">
+        <div class="stat"><strong id="totalCount">133</strong> credentials</div>
+        <div class="stat"><strong>02</strong> collections</div>
+        <div class="stat"><strong>01</strong> continuous journey</div>
+      </div>
+    </section>
+
+    <section id="certificates">
+      <div class="filter-shell">
+        <div class="tabs" role="tablist" aria-label="Certificate categories">
+          <button class="tab active" id="coursesTab" role="tab" aria-selected="true" aria-controls="certificateGrid" data-category="courses">
+            Courses &amp; Learning <span class="tab-count" id="coursesCount">73</span>
+          </button>
+          <button class="tab" id="eventsTab" role="tab" aria-selected="false" aria-controls="certificateGrid" data-category="events">
+            Event Participation <span class="tab-count" id="eventsCount">60</span>
+          </button>
+        </div>
+        <div class="filter-note">SELECT A COLLECTION TO EXPLORE</div>
+      </div>
+
+      <div class="section-head">
+        <div><h2 id="collectionTitle">Courses &amp; Learning</h2><p id="collectionSubtitle">Certificates earned through courses, workshops and structured learning.</p></div>
+        <div class="result-count" id="resultCount">73 CERTIFICATES</div>
+      </div>
+      <div class="certificate-grid" id="certificateGrid" role="tabpanel" aria-live="polite"></div>
+      <div class="empty-state" id="emptyState">No certificates are available in this collection.</div>
+      <p class="footer-note">Select any certificate to view it in full size. Use the close button or press Escape to return to the collection.</p>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Certificate preview">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close certificate preview">&times;</button>
+    <img id="lightboxImage" src="" alt="Expanded certificate">
+    <div class="lightbox-caption" id="lightboxCaption"></div>
+  </div>
+
+  <script>
+    const certificateData = {"courses": [{"path": "courses/ai-impact-pledge-badge.png", "title": "AI Impact Pledge", "issuer": "Ministry of Electronics and Information Technology", "kind": "Course / learning"}, {"path": "courses/Anthropic certificates/a1_page-0001.jpg", "title": "Teaching the AI Fluency Framework", "issuer": "Anthropic", "kind": "Course / learning"}, {"path": "courses/Anthropic certificates/a2_page-0001.jpg", "title": "Introduction to Model Context Protocol", "issuer": "Anthropic", "kind": "Course / learning"}, {"path": "courses/Anthropic certificates/a3_page-0001.jpg", "title": "Introduction to Agent Skills", "issuer": "Anthropic", "kind": "Course / learning"}, {"path": "courses/Anthropic certificates/a4_page-0001.jpg", "title": "Claude Code in Action", "issuer": "Anthropic", "kind": "Course / learning"}, {"path": "courses/Anthropic certificates/a5_page-0001.jpg", "title": "Claude 101", "issuer": "Anthropic", "kind": "Course / learning"}, {"path": "courses/Anthropic certificates/a6_page-0001.jpg", "title": "Claude with the Anthropic API", "issuer": "Anthropic", "kind": "Course / learning"}, {"path": "courses/Anthropic certificates/a7_page-0001.jpg", "title": "AI Fluency Framework & Foundations", "issuer": "Anthropic", "kind": "Course / learning"}, {"path": "courses/Anthropic certificates/a8_page-0001.jpg", "title": "AI Fluency for Students", "issuer": "Anthropic", "kind": "Course / learning"}, {"path": "courses/Anthropic certificates/a9_page-0001.jpg", "title": "AI Fluency for Nonprofits", "issuer": "Anthropic", "kind": "Course / learning"}, {"path": "courses/be10x certificate_page-0001.jpg", "title": "AI Tools Workshop", "issuer": "be10x", "kind": "Course / learning"}, {"path": "courses/cybersecurity (2)_page-0001.jpg", "title": "Cybersecurity", "issuer": "Certificate issuer shown on certificate", "kind": "Course / learning"}, {"path": "courses/Cybersecurity_page-0001.jpg", "title": "Cybersecurity", "issuer": "Skill India / NSDC", "kind": "Course / learning"}, {"path": "courses/InfySpringboot certificates/infy Architect cloud computing _page-0001.jpg", "title": "Architecting on Cloud Computing", "issuer": "Infosys Springboard", "kind": "Course / learning"}, {"path": "courses/InfySpringboot certificates/infy cloud computing_page-0001.jpg", "title": "Cloud Computing", "issuer": "Infosys Springboard", "kind": "Course / learning"}, {"path": "courses/InfySpringboot certificates/infy DBMS P1_page-0001.jpg", "title": "Database Management Systems — Part 1", "issuer": "Infosys Springboard", "kind": "Course / learning"}, {"path": "courses/InfySpringboot certificates/infy DBMS P2_page-0001.jpg", "title": "Database Management Systems — Part 2", "issuer": "Infosys Springboard", "kind": "Course / learning"}, {"path": "courses/InfySpringboot certificates/infy java_page-0001.jpg", "title": "Java Programming", "issuer": "Infosys Springboard", "kind": "Course / learning"}, {"path": "courses/InfySpringboot certificates/infy propmt engg_page-0001.jpg", "title": "Prompt Engineering", "issuer": "Infosys Springboard", "kind": "Course / learning"}, {"path": "courses/InfySpringboot certificates/infy python P2_page-0001.jpg", "title": "Python Programming — Part 2", "issuer": "Infosys Springboard", "kind": "Course / learning"}, {"path": "courses/InfySpringboot certificates/infy python_page-0001.jpg", "title": "Python Programming", "issuer": "Infosys Springboard", "kind": "Course / learning"}, {"path": "courses/InfySpringboot certificates/infy ReactJS_page-0001.jpg", "title": "ReactJS", "issuer": "Infosys Springboard", "kind": "Course / learning"}, {"path": "courses/InfySpringboot certificates/infy SpringBoard AIML_page-0001.jpg", "title": "Artificial Intelligence & Machine Learning", "issuer": "Infosys Springboard", "kind": "Course / learning"}, {"path": "courses/InfySpringboot certificates/infy W3.CSS for Web Development _page-0001.jpg", "title": "W3.CSS for Web Development", "issuer": "Infosys Springboard", "kind": "Course / learning"}, {"path": "courses/IoT_page-0001.jpg", "title": "Internet of Things", "issuer": "NIELIT", "kind": "Course / learning"}, {"path": "courses/kwach security_page-0001.jpg", "title": "Cybersecurity / Security Awareness", "issuer": "Kawach.AI", "kind": "Course / learning"}, {"path": "courses/meity python _page-0001.jpg", "title": "Python Programming", "issuer": "MeitY / RCCIIT", "kind": "Course / learning"}, {"path": "courses/Python Cloud Contest/Achievements 0- sagnikpaul-2523 _ Microsoft Learn_page-0001.jpg", "title": "Microsoft Learn Achievement 0", "issuer": "Microsoft Learn", "kind": "Course / learning"}, {"path": "courses/Python Cloud Contest/Achievements 1- sagnikpaul-2523 _ Microsoft Learn_page-0001.jpg", "title": "Microsoft Learn Achievement 1", "issuer": "Microsoft Learn", "kind": "Course / learning"}, {"path": "courses/Python Cloud Contest/Achievements 10- sagnikpaul-2523 _ Microsoft Learn_page-0001.jpg", "title": "Microsoft Learn Achievement 10", "issuer": "Microsoft Learn", "kind": "Course / learning"}, {"path": "courses/Python Cloud Contest/Achievements 11- sagnikpaul-2523 _ Microsoft Learn_page-0001.jpg", "title": "Microsoft Learn Achievement 11", "issuer": "Microsoft Learn", "kind": "Course / learning"}, {"path": "courses/Python Cloud Contest/Achievements 12 - sagnikpaul-2523 _ Microsoft Learn_page-0001.jpg", "title": "Microsoft Learn Achievement 12", "issuer": "Microsoft Learn", "kind": "Course / learning"}, {"path": "courses/Python Cloud Contest/Achievements 13 - sagnikpaul-2523 _ Microsoft Learn_page-0001.jpg", "title": "Microsoft Learn Achievement 13", "issuer": "Microsoft Learn", "kind": "Course / learning"}, {"path": "courses/Python Cloud Contest/Achievements 2 - sagnikpaul-2523 _ Microsoft Learn_page-0001.jpg", "title": "Microsoft Learn Achievement 2", "issuer": "Microsoft Learn", "kind": "Course / learning"}, {"path": "courses/Python Cloud Contest/Achievements 3- sagnikpaul-2523 _ Microsoft Learn_page-0001.jpg", "title": "Microsoft Learn Achievement 3", "issuer": "Microsoft Learn", "kind": "Course / learning"}, {"path": "courses/Python Cloud Contest/Achievements 4 - sagnikpaul-2523 _ Microsoft Learn_page-0001.jpg", "title": "Microsoft Learn Achievement 4", "issuer": "Microsoft Learn", "kind": "Course / learning"}, {"path": "courses/Python Cloud Contest/Achievements 5 - sagnikpaul-2523 _ Microsoft Learn_page-0001.jpg", "title": "Microsoft Learn Achievement 5", "issuer": "Microsoft Learn", "kind": "Course / learning"}, {"path": "courses/Python Cloud Contest/Achievements 6 - sagnikpaul-2523 _ Microsoft Learn_page-0001.jpg", "title": "Microsoft Learn Achievement 6", "issuer": "Microsoft Learn", "kind": "Course / learning"}, {"path": "courses/Python Cloud Contest/Achievements 7 - sagnikpaul-2523 _ Microsoft Learn_page-0001.jpg", "title": "Microsoft Learn Achievement 7", "issuer": "Microsoft Learn", "kind": "Course / learning"}, {"path": "courses/Python Cloud Contest/Achievements 8 - sagnikpaul-2523 _ Microsoft Learn_page-0001.jpg", "title": "Microsoft Learn Achievement 8", "issuer": "Microsoft Learn", "kind": "Course / learning"}, {"path": "courses/Python Cloud Contest/Achievements 9 - sagnikpaul-2523 _ Microsoft Learn_page-0001.jpg", "title": "Microsoft Learn Achievement 9", "issuer": "Microsoft Learn", "kind": "Course / learning"}, {"path": "courses/Python_page-0001.jpg", "title": "Python Programming", "issuer": "NIELIT", "kind": "Course / learning"}, {"path": "courses/SAGNIK PAUL  PY_page-0001.jpg", "title": "Microsoft Learn Achievement", "issuer": "Microsoft Learn", "kind": "Course / learning"}, {"path": "courses/Sagnik Paul - Certificate_page-0001.jpg", "title": "AI Learning Certificate", "issuer": "Issuer shown on certificate", "kind": "Course / learning"}, {"path": "courses/SAGNIK PAUL INTEL_page-0001.jpg", "title": "Digital Readiness", "issuer": "Intel", "kind": "Course / learning"}, {"path": "courses/SAGNIK PAUL MS WEBDEV_page-0001.jpg", "title": "Web Development Learning Achievement", "issuer": "Microsoft Learn", "kind": "Course / learning"}, {"path": "courses/SAGNIK PAUL WEBDEV_page-0001.jpg", "title": "Web Development", "issuer": "Certificate issuer shown on certificate", "kind": "Course / learning"}, {"path": "courses/SAGNIK PAUL_Micro_Learning_Module_Certificate.png", "title": "Micro Learning Module", "issuer": "Atal Innovation Mission, NITI Aayog", "kind": "Course / learning"}, {"path": "courses/SAGNIK-blockchainday.jpeg", "title": "Blockchain Day", "issuer": "GDG / Avalanche community", "kind": "Course / learning"}, {"path": "courses/SAGNIKPAUL-skill India AI for Entrepreneurship_page-0001.jpg", "title": "AI for Entrepreneurship", "issuer": "Skill India / NSDC", "kind": "Course / learning"}, {"path": "courses/Special AI/SAGNIK PAUL _Generative_AI_Certificate.png", "title": "Generative AI", "issuer": "Intel AI Global Impact Festival", "kind": "Course / learning"}, {"path": "courses/Special AI/SAGNIK PAUL _Micro_Learning_Module_Certificate.png", "title": "Micro Learning Module", "issuer": "Intel AI Global Impact Festival", "kind": "Course / learning"}, {"path": "courses/Special AI/SAGNIK PAUL _Responsible_AI_Certificate.png", "title": "Responsible AI", "issuer": "Intel AI Global Impact Festival", "kind": "Course / learning"}, {"path": "courses/Special AI/SAGNIK PAUL _Space_AI_Certificate.png", "title": "Space AI", "issuer": "Intel AI Global Impact Festival", "kind": "Course / learning"}, {"path": "courses/Special AI/SAGNIK PAUL _Sport_AI_Certificate.png", "title": "Sport AI", "issuer": "Intel AI Global Impact Festival", "kind": "Course / learning"}, {"path": "courses/Special AI/Sagnik_Paul-AI for Future Workforce_page-0001.jpg", "title": "AI for Future Workforce", "issuer": "Intel Digital Readiness", "kind": "Course / learning"}, {"path": "courses/Udemy/u adobe photoshop_page-0001.jpg", "title": "adobe photoshop", "issuer": "Udemy", "kind": "Course / learning"}, {"path": "courses/Udemy/u advanced react JS_page-0001.jpg", "title": "advanced react JS", "issuer": "Udemy", "kind": "Course / learning"}, {"path": "courses/Udemy/u CSS, js, python_page-0001.jpg", "title": "CSS, js, python", "issuer": "Udemy", "kind": "Course / learning"}, {"path": "courses/Udemy/u flask_page-0001.jpg", "title": "flask", "issuer": "Udemy", "kind": "Course / learning"}, {"path": "courses/Udemy/u Jarvis Ai_page-0001.jpg", "title": "Jarvis Ai", "issuer": "Udemy", "kind": "Course / learning"}, {"path": "courses/Udemy/u java 0-job_page-0001.jpg", "title": "java 0-job", "issuer": "Udemy", "kind": "Course / learning"}, {"path": "courses/Udemy/u java bootcamp_page-0001.jpg", "title": "java bootcamp", "issuer": "Udemy", "kind": "Course / learning"}, {"path": "courses/Udemy/u java_page-0001.jpg", "title": "java", "issuer": "Udemy", "kind": "Course / learning"}, {"path": "courses/Udemy/u js php python_page-0001.jpg", "title": "js php python", "issuer": "Udemy", "kind": "Course / learning"}, {"path": "courses/Udemy/u JS with html,css_page-0001.jpg", "title": "JS with html,css", "issuer": "Udemy", "kind": "Course / learning"}, {"path": "courses/Udemy/u mastering HTML5 & CSS3_page-0001.jpg", "title": "mastering HTML5 & CSS3", "issuer": "Udemy", "kind": "Course / learning"}, {"path": "courses/Udemy/u orgz behavior_page-0001.jpg", "title": "orgz behavior", "issuer": "Udemy", "kind": "Course / learning"}, {"path": "courses/Udemy/u power Bi & data visualization_page-0001.jpg", "title": "power Bi & data visualization", "issuer": "Udemy", "kind": "Course / learning"}, {"path": "courses/Udemy/u python_flask_page-0001.jpg", "title": "python flask", "issuer": "Udemy", "kind": "Course / learning"}, {"path": "courses/Udemy/u react crash course_page-0001.jpg", "title": "react crash course", "issuer": "Udemy", "kind": "Course / learning"}, {"path": "courses/Udemy/u statistics and excel_page-0001.jpg", "title": "statistics and excel", "issuer": "Udemy", "kind": "Course / learning"}, {"path": "courses/Web Designing and Publishing_page-0001.jpg", "title": "Web Designing and Publishing", "issuer": "NIELIT", "kind": "Course / learning"}], "events": [{"path": "events/12.png", "title": "TechTrix 2025 — Certificate", "issuer": "RCCIIT / TechTrix 2025", "kind": "Event participation"}, {"path": "events/129.png", "title": "IEEE Student Branch — Certificate", "issuer": "IEEE", "kind": "Event participation"}, {"path": "events/136.png", "title": "TechTrix 2025 — Certificate", "issuer": "RCCIIT / TechTrix 2025", "kind": "Event participation"}, {"path": "events/24.png", "title": "TechTrix 2025 — Certificate", "issuer": "RCCIIT / TechTrix 2025", "kind": "Event participation"}, {"path": "events/29f0afb0-7a8a-4390-9f46-8535ddb262a9_page-0001.jpg", "title": "29f0afb0 7a8a 4390 9f46 8535ddb262a9", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/61.png", "title": "IEEE Student Branch — Certificate", "issuer": "IEEE", "kind": "Event participation"}, {"path": "events/79c63ee2-6058-4751-84b1-4e82a9c39195.png", "title": "Quiz / Learning Event", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/85.png", "title": "TechTrix 2025 — Certificate", "issuer": "RCCIIT / TechTrix 2025", "kind": "Event participation"}, {"path": "events/90 org.png", "title": "TechTrix 2025 — Organising Certificate", "issuer": "RCCIIT / TechTrix 2025", "kind": "Event participation"}, {"path": "events/adobe hackathon_page-0001.jpg", "title": "Adobe Hackathon", "issuer": "Adobe", "kind": "Event participation"}, {"path": "events/AI for Bharat Hackathon_page-0001.jpg", "title": "AI for Bharat Hackathon", "issuer": "AI for Bharat Hackathon", "kind": "Event participation"}, {"path": "events/Article-66_page-0001.jpg", "title": "Article 66", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/article.png", "title": "article", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/Artwork-15_page-0001.jpg", "title": "Artwork 15", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/BGMI-19_page-0001 (1).jpg", "title": "BGMI 19 page 0001 (1)", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/BGMI-19_page-0001.jpg", "title": "BGMI 19", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/certificate.jpg", "title": "certificate", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/Certificate.png", "title": "Certificate", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/ChatGPT AI QuizOff_page-0001.jpg", "title": "ChatGPT AI QuizOff", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/devheat hack_page-0001.jpg", "title": "DevHeat Hackathon", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/devheat spring.jpg", "title": "DevHeat Spring", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/eureka_page-0001.jpg", "title": "eureka", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/EY hackathon.jpg", "title": "EY Hackathon", "issuer": "EY", "kind": "Event participation"}, {"path": "events/EY TECHATHON 6.0_page-0001.jpg", "title": "EY Techathon 6.0", "issuer": "EY", "kind": "Event participation"}, {"path": "events/googleCampuscrew_page-0001.jpg", "title": "Google Campus Crew — Milestone", "issuer": "Google", "kind": "Event participation"}, {"path": "events/hackamongus-heritage_page-0001.jpg", "title": "HackAmongUs — Heritage", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/hackForGreen_page-0001 (1).jpg", "title": "Hack for Green", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/hackForGreen_page-0001.jpg", "title": "Hack for Green", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/ideathon NIT durgaput_page-0001.jpg", "title": "Ideathon — NIT Durgapur", "issuer": "NIT Durgapur", "kind": "Event participation"}, {"path": "events/igniter op shield organier.jpeg", "title": "IgniteX — Organising Team", "issuer": "IgniteX Club, RCCIIT", "kind": "Event participation"}, {"path": "events/KDSH_2026_Sagnik_Paul_page-0001.jpg", "title": "Kharagpur Data Science Hackathon 2026", "issuer": "Kharagpur Data Science Society", "kind": "Event participation"}, {"path": "events/MIND EYE.png", "title": "Mind's Eye — TechTrix 2025", "issuer": "RCCIIT / TechTrix 2025", "kind": "Event participation"}, {"path": "events/paiwwsvzpl1771568024_sagnik-paul.jpg", "title": "paiwwsvzpl1771568024 sagnik paul", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/paiwwsvzpl1771568024_sagnik-paul_small.jpg", "title": "paiwwsvzpl1771568024 sagnik paul small", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/Poetry-32_page-0001.jpg", "title": "Poetry 32", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/poetry.jpg", "title": "poetry", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/poetryinnov25prize1.jpeg", "title": "Poetry Innovation 2025 — Prize", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/poetryinnov25prize2.jpeg", "title": "Poetry Innovation 2025 — Prize", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/prodX IIThyderabad.jpg", "title": "ProdX — IIT Hyderabad", "issuer": "IIT Hyderabad", "kind": "Event participation"}, {"path": "events/Quiz_Devengers_page-0001.jpg", "title": "Quiz Devengers", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/quizify organizer_page-0001.jpg", "title": "quizify organizer", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/RECON6_page-0001.jpg", "title": "RECON6", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/Reel Lens-8_page-0001.jpg", "title": "Reel Lens 8", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/Sagnik Paul_ACMorg_page-0001.jpg", "title": "ACM Organising Team", "issuer": "ACM", "kind": "Event participation"}, {"path": "events/sagnik_hackyourbrains_page-0001.jpg", "title": "Hack Your Brains", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/SAGNIK_PAUL-1.png", "title": "SAGNIK PAUL 1", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/SAGNIK_PAUL-2.png", "title": "SAGNIK PAUL 2", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/SAGNIK_PAUL-3.png", "title": "SAGNIK PAUL 3", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/SAGNIK_PAUL-4.png", "title": "SAGNIK PAUL 4", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/SAGNIK_PAUL_-1.png", "title": "SAGNIK PAUL 1", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/SAGNIK_PAUL_-2.png", "title": "SAGNIK PAUL 2", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/SAGNIK_PAUL_-3.png", "title": "SAGNIK PAUL 3", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/SAGNIK_PAUL_.png", "title": "SAGNIK PAUL", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/SAGNIK_PAUL_vol.png", "title": "SAGNIK PAUL vol", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/Shutterbugs-234_page-0001.jpg", "title": "Shutterbugs 234", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/shutterbugs.png", "title": "shutterbugs", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/solution challenge_page-0001.jpg", "title": "Solution Challenge", "issuer": "Google Developer community", "kind": "Event participation"}, {"path": "events/Tata Quiz of Tata Imagination_page-0001.jpg", "title": "Tata Imagination Challenge Quiz", "issuer": "Tata", "kind": "Event participation"}, {"path": "events/techC.png", "title": "techC", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}, {"path": "events/TechC_2-2_page-0001.jpg", "title": "TechC 2 2", "issuer": "Event organiser shown on certificate", "kind": "Event participation"}]};
+
+    const grid = document.getElementById('certificateGrid');
+    const tabs = [...document.querySelectorAll('.tab')];
+    const title = document.getElementById('collectionTitle');
+    const subtitle = document.getElementById('collectionSubtitle');
+    const resultCount = document.getElementById('resultCount');
+    const emptyState = document.getElementById('emptyState');
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImage = document.getElementById('lightboxImage');
+    const lightboxCaption = document.getElementById('lightboxCaption');
+    const lightboxClose = document.getElementById('lightboxClose');
+    let activeCollection = 'courses';
+    let previousFocus = null;
+
+    document.getElementById('totalCount').textContent =
+      certificateData.courses.length + certificateData.events.length;
+    document.getElementById('coursesCount').textContent = certificateData.courses.length;
+    document.getElementById('eventsCount').textContent = certificateData.events.length;
+
+    function safePath(path) {
+      return ['assets', ...path.split('/')].map(part => encodeURIComponent(part)).join('/');
+    }
+
+    function renderCollection(category) {
+      activeCollection = category;
+      const isCourses = category === 'courses';
+      const items = certificateData[category] || [];
+      tabs.forEach(tab => {
+        const active = tab.dataset.category === category;
+        tab.classList.toggle('active', active);
+        tab.setAttribute('aria-selected', String(active));
+      });
+      title.textContent = isCourses ? 'Courses & Learning' : 'Event Participation';
+      subtitle.textContent = isCourses
+        ? 'Certificates earned through courses, workshops and structured learning.'
+        : 'Recognition, participation and achievements from events and competitions.';
+      resultCount.textContent = `${items.length} CERTIFICATES`;
+      grid.innerHTML = '';
+      emptyState.style.display = items.length ? 'none' : 'block';
+
+      items.forEach((item, index) => {
+        const card = document.createElement('article');
+        card.className = 'certificate-card';
+        card.style.animationDelay = `${Math.min(index % 20, 12) * 35}ms`;
+
+        const preview = document.createElement('button');
+        preview.className = 'certificate-preview';
+        preview.type = 'button';
+        preview.setAttribute('aria-label', `Enlarge ${item.title}`);
+        const img = document.createElement('img');
+        img.src = safePath(item.path);
+        img.alt = `${item.title} certificate`;
+        img.loading = index < 10 ? 'eager' : 'lazy';
+        img.decoding = 'async';
+        img.addEventListener('error', () => {
+          img.alt = `Unable to load ${item.title}. Check the image path: ${item.path}`;
+          preview.style.cursor = 'not-allowed';
+          preview.style.background = 'linear-gradient(135deg,#1b2a40,#111a2a)';
+          preview.innerHTML = `<span style="color:#98a8bd;font-size:11px;text-align:center;line-height:1.6">Image not found<br><small>${item.path}</small></span>`;
+        });
+        preview.appendChild(img);
+        const zoom = document.createElement('span');
+        zoom.className = 'zoom-hint';
+        zoom.innerHTML = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>';
+        preview.appendChild(zoom);
+        preview.addEventListener('click', () => openLightbox(item));
+
+        const copy = document.createElement('div');
+        copy.className = 'card-copy';
+        const kind = document.createElement('div');
+        kind.className = 'card-kind';
+        kind.textContent = item.kind;
+        const heading = document.createElement('h3');
+        heading.textContent = item.title;
+        const issuer = document.createElement('div');
+        issuer.className = 'issuer';
+        issuer.textContent = `Issued by ${item.issuer}`;
+        copy.append(kind, heading, issuer);
+        card.append(preview, copy);
+        grid.appendChild(card);
+      });
+    }
+
+    function openLightbox(item) {
+      const imagePath = safePath(item.path);
+      previousFocus = document.activeElement;
+      lightboxImage.src = imagePath;
+      lightboxImage.alt = `${item.title} — certificate issued by ${item.issuer}`;
+      lightboxCaption.textContent = `${item.title} · ${item.issuer}`;
+      lightbox.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      lightboxClose.focus();
+    }
+
+    function closeLightbox() {
+      lightbox.classList.remove('open');
+      document.body.style.overflow = '';
+      lightboxImage.src = '';
+      if (previousFocus) previousFocus.focus();
+    }
+
+    tabs.forEach(tab => tab.addEventListener('click', () => renderCollection(tab.dataset.category)));
+    lightboxClose.addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', event => {
+      if (event.target === lightbox) closeLightbox();
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox();
+    });
+
+    renderCollection('courses');
+  </script>
+
+<script>
+const portfolioThemeRoot=document.documentElement,portfolioThemeBtn=document.getElementById('themeToggle');
+const portfolioThemeSaved=localStorage.getItem('sagnik-theme');if(portfolioThemeSaved)portfolioThemeRoot.dataset.theme=portfolioThemeSaved;
+function syncPortfolioThemeIcon(){if(portfolioThemeBtn)portfolioThemeBtn.innerHTML=portfolioThemeRoot.dataset.theme==='dark'?'<i class="fa-solid fa-sun"></i>':'<i class="fa-solid fa-moon"></i>'}
+syncPortfolioThemeIcon();
+portfolioThemeBtn?.addEventListener('click',()=>{portfolioThemeRoot.dataset.theme=portfolioThemeRoot.dataset.theme==='dark'?'light':'dark';localStorage.setItem('sagnik-theme',portfolioThemeRoot.dataset.theme);syncPortfolioThemeIcon()});
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

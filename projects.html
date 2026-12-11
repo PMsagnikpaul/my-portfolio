@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b1220">
+<meta name="description" content="Selected projects by Sagnik Paul across AI, machine learning, analytics and web development.">
+<title>Sagnik Paul | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b1220;--surface:#121d30;--border:rgba(137,164,199,.19);--strong:rgba(105,238,208,.42);--text:#edf3fb;--muted:#98a8bd;--accent:#68e8cb;--shadow:0 22px 65px rgba(0,0,0,.25)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;min-height:100vh;color:var(--text);font-family:Inter,system-ui,sans-serif;background:radial-gradient(ellipse at 12% 0%,rgba(63,126,151,.13),transparent 34%),radial-gradient(ellipse at 95% 24%,rgba(57,100,139,.1),transparent 28%),var(--bg)}a{color:inherit;text-decoration:none}
+.topbar{position:sticky;top:0;z-index:50;height:76px;background:rgba(8,14,25,.88);backdrop-filter:blur(18px);border-bottom:1px solid var(--border)}
+.nav-inner{width:min(1600px,calc(100% - 7vw));height:100%;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:inline-flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.08em}.brand-mark{width:39px;height:39px;display:grid;place-items:center;border:1px solid var(--accent);color:var(--accent);border-radius:12px;font-size:19px}.brand-name span{color:var(--accent)}
+.nav-links{display:flex;align-items:center;gap:28px;color:var(--muted);font-size:13px;font-weight:600}.nav-links a{transition:color .2s}.nav-links a:hover,.nav-links .back-link{color:var(--accent)}
+.page-wrap{width:min(1600px,calc(100% - 7vw));margin:auto;padding:74px 0 100px}.hero{max-width:900px;margin-bottom:38px;animation:rise .7s both}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;color:var(--accent);font:700 11px "Space Mono",monospace;letter-spacing:.17em;text-transform:uppercase}.eyebrow:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 6px rgba(104,232,203,.12)}
+h1{margin:16px 0 14px;font-size:clamp(42px,6vw,76px);line-height:.98;letter-spacing:-.065em;font-weight:800}h1 span{background:linear-gradient(100deg,#68e8cb,#5b9ad9 75%,#7b83f5);-webkit-background-clip:text;background-clip:text;color:transparent}
+.intro{max-width:730px;margin:0;color:var(--muted);font-size:16px;line-height:1.8}.hero-meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}.meta-chip{padding:10px 14px;border:1px solid var(--border);border-radius:11px;background:rgba(19,31,50,.68);color:var(--muted);font-size:12px}.meta-chip strong{color:var(--text);font:700 12px "Space Mono",monospace;margin-right:5px}
+.toolbar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0 0 34px;padding:12px;border:1px solid var(--border);border-radius:15px;background:rgba(17,28,46,.82);box-shadow:var(--shadow)}
+.filters{display:flex;gap:7px;flex-wrap:wrap}.filter-btn{border:1px solid transparent;border-radius:9px;padding:10px 14px;background:transparent;color:var(--muted);font:600 12px Inter,sans-serif;cursor:pointer;transition:.22s}.filter-btn:hover{color:var(--text);background:rgba(255,255,255,.04)}.filter-btn.active{color:#071b1a;background:var(--accent);border-color:var(--accent);font-weight:800}
+.search-wrap{position:relative;min-width:220px}.search-wrap input{width:100%;border:1px solid var(--border);outline:none;border-radius:9px;padding:10px 13px 10px 36px;background:#0d1829;color:var(--text);font:12px Inter,sans-serif}.search-wrap input:focus{border-color:var(--accent)}.search-icon{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--muted)}
+.project-section{margin-top:44px;scroll-margin-top:100px}.section-heading{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:17px}.section-kicker{color:var(--accent);font:700 10px "Space Mono",monospace;letter-spacing:.15em;text-transform:uppercase}.section-heading h2{margin:7px 0 0;font-size:22px;letter-spacing:-.04em}.section-heading p{margin:7px 0 0;color:var(--muted);font-size:12px}.section-count{white-space:nowrap;color:var(--muted);font:11px "Space Mono",monospace}
+.project-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.project-card{min-width:0;overflow:hidden;display:flex;flex-direction:column;border:1px solid var(--border);border-radius:16px;background:linear-gradient(145deg,rgba(24,38,60,.97),rgba(15,25,42,.98));box-shadow:0 10px 30px rgba(0,0,0,.12);opacity:0;transform:translateY(15px);animation:cardIn .48s ease forwards;transition:transform .25s,border-color .25s,box-shadow .25s}.project-card:hover{transform:translateY(-5px);border-color:var(--strong);box-shadow:0 18px 38px rgba(0,0,0,.24)}
+.project-visual{height:118px;position:relative;overflow:hidden;display:grid;place-items:center;background:radial-gradient(circle at 50% 45%,rgba(104,232,203,.12),transparent 55%),linear-gradient(135deg,#172940,#0e1929);border-bottom:1px solid var(--border)}
+.project-visual:before,.project-visual:after{content:"";position:absolute;border:1px solid rgba(104,232,203,.13);border-radius:50%;width:190px;height:190px}.project-visual:after{width:130px;height:130px;border-color:rgba(112,163,216,.13)}
+.visual-inner{z-index:1;display:flex;flex-direction:column;align-items:center;gap:10px;color:var(--accent)}.visual-icon{width:54px;height:54px;border:1px solid rgba(104,232,203,.35);border-radius:17px;background:rgba(104,232,203,.09);display:grid;place-items:center;font-size:28px;box-shadow:0 8px 25px rgba(0,0,0,.16)}.visual-label{font:700 9px "Space Mono",monospace;letter-spacing:.16em;color:#a5b8cc;text-transform:uppercase}
+
+.card-body{display:flex;flex-direction:column;flex:1;padding:16px 16px 15px}.card-topline{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:9px}.category-label{color:var(--accent);font:700 9px "Space Mono",monospace;letter-spacing:.1em;text-transform:uppercase}.project-number{color:#71839c;font:10px "Space Mono",monospace}
+.project-title{font-size:15px;line-height:1.35;letter-spacing:-.025em;margin:0 0 11px}.stack{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;min-height:24px}.stack span{padding:5px 7px;border:1px solid rgba(137,164,199,.17);border-radius:6px;background:rgba(8,17,30,.42);color:#aab9cc;font:9px "Space Mono",monospace}
+.description{color:var(--muted);font-size:11.5px;line-height:1.65;margin:0 0 18px;flex:1}.card-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:auto}
+.action-btn{display:flex;align-items:center;justify-content:center;gap:7px;min-height:37px;padding:8px 7px;border:1px solid var(--border);border-radius:8px;color:var(--text);font-size:10px;font-weight:700;transition:.22s;white-space:nowrap}.action-btn svg{width:13px;height:13px;flex:none}.action-btn:hover{border-color:var(--accent);color:var(--accent);background:rgba(104,232,203,.07);transform:translateY(-2px)}.action-btn.live{border-color:rgba(104,232,203,.34);color:var(--accent)}.action-btn.live:hover{background:var(--accent);color:#071b1a}
+.empty-state{display:none;padding:50px 20px;text-align:center;border:1px dashed var(--border);border-radius:15px;color:var(--muted)}.footer{margin-top:55px;padding-top:20px;border-top:1px solid var(--border);display:flex;justify-content:space-between;gap:15px;color:#71839c;font-size:11px}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}@keyframes cardIn{to{opacity:1;transform:translateY(0)}}
+@media(max-width:1250px){.project-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:900px){.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.toolbar{align-items:stretch;flex-direction:column}.search-wrap{width:100%}}
+@media(max-width:620px){.topbar{height:66px}.nav-inner,.page-wrap{width:calc(100% - 30px)}.page-wrap{padding-top:50px}.nav-links{gap:14px;font-size:12px}.nav-links a:not(.back-link){display:none}.project-grid{gap:12px}.project-visual{height:140px}.card-body{padding:13px}.project-title{font-size:13px}.description{font-size:11px}.action-btn{font-size:9px}.filter-btn{padding:9px 10px;font-size:11px}}
+@media(max-width:420px){.project-grid{grid-template-columns:1fr}.project-visual{height:190px}.card-body{padding:16px}.project-title{font-size:15px}.description{font-size:12px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
+
+/* Unified portfolio navigation */
+.portfolio-navbar{background:rgba(8,14,25,.88)!important;backdrop-filter:blur(18px);border-bottom:1px solid var(--line,rgba(137,164,199,.19));padding:11px 0;z-index:100}
+.portfolio-navbar .navbar-brand{font-family:Manrope,Inter,sans-serif;font-weight:800;letter-spacing:.1em;color:var(--text,#edf3fb)!important;font-size:1rem}
+.portfolio-navbar .brand-mark{display:inline-grid;place-items:center;width:32px;height:32px;border:1px solid var(--accent,#68e8cb);border-radius:9px;margin-right:8px;color:var(--accent,#68e8cb);font-size:1.05rem}
+.portfolio-navbar .accent{color:var(--accent,#68e8cb)}
+.portfolio-navbar .nav-link{display:flex;align-items:center;gap:4px;color:var(--muted,#98a8bd)!important;font:700 12px Manrope,Inter,sans-serif;padding:10px 12px!important;border-radius:8px;transition:color .2s,background .2s}
+.portfolio-navbar .nav-link:hover,.portfolio-navbar .nav-link.active{color:var(--accent,#68e8cb)!important;background:rgba(104,232,203,.07)}
+.portfolio-navbar .theme-toggle{border:1px solid var(--line,rgba(137,164,199,.19));background:var(--panel,#121b2d);color:var(--accent,#68e8cb);width:37px;height:37px;border-radius:50%}
+.portfolio-navbar .navbar-toggler{color:var(--text,#edf3fb);border-color:var(--line,rgba(137,164,199,.19))}
+.portfolio-navbar .navbar-toggler:focus{box-shadow:none}
+.portfolio-navbar .dropdown-menu{background:var(--panel,#121b2d);border:1px solid var(--line,rgba(137,164,199,.19));box-shadow:0 14px 35px rgba(0,0,0,.25)}
+.portfolio-navbar .dropdown-item{color:var(--text,#edf3fb);font-size:12px;padding:9px 14px}
+.portfolio-navbar .dropdown-item:hover{background:rgba(104,232,203,.1);color:var(--accent,#68e8cb)}
+@media(max-width:991.98px){.portfolio-navbar .navbar-collapse{padding:12px 0 8px}.portfolio-navbar .navbar-nav{align-items:stretch!important}.portfolio-navbar .nav-link{padding:10px 12px!important}.portfolio-navbar .nav-item{margin:2px 0!important}.portfolio-navbar .nav-cta{display:inline-block;margin:5px 0}}
+
+
+body{padding-top:76px}
+@media(max-width:620px){body{padding-top:66px}}
+
+[data-theme="light"]{--bg:#f6f8fc;--surface:#fff;--border:rgba(35,55,85,.14);--text:#101827;--muted:#59677d;--accent:#087f72;--strong:rgba(8,127,114,.35);--shadow:0 22px 65px rgba(31,52,87,.10)}
+[data-theme="light"] .topbar{background:rgba(246,248,252,.9)}
+[data-theme="light"] .project-card{background:linear-gradient(145deg,#fff,#f2f6fb)}
+[data-theme="light"] .project-visual{background:radial-gradient(circle at 50% 45%,rgba(8,127,114,.1),transparent 55%),linear-gradient(135deg,#eaf2f7,#f8fbff)}
+</style><link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+<style>
+
+/* ================================================================
+   PORTFOLIO DESIGN SYSTEM COMPATIBILITY LAYER
+   Shared visual language: Manrope + DM Mono, midnight navy, mint.
+   ================================================================ */
+:root {
+  --bg:#090d18; --bg2:#0e1423; --panel:#121b2d; --surface:#121b2d;
+  --surface-2:#17243a; --text:#f2f5fb; --muted:#9aa7bc;
+  --line:rgba(151,174,211,.16); --border:rgba(151,174,211,.16);
+  --accent:#75f0d0; --accent2:#8b8cff; --strong:rgba(117,240,208,.42);
+  --shadow:0 24px 70px rgba(0,0,0,.26);
+}
+html[data-theme="light"] {
+  --bg:#f6f8fc; --bg2:#edf1f8; --panel:#fff; --surface:#fff;
+  --surface-2:#f4f7fb; --text:#101827; --muted:#59677d;
+  --line:rgba(35,55,85,.14); --border:rgba(35,55,85,.14);
+  --accent:#087f72; --accent2:#595bdc; --strong:rgba(8,127,114,.35);
+  --shadow:0 24px 60px rgba(31,52,87,.10);
+}
+html,body { min-height:100%; }
+body { font-family:'Manrope',sans-serif!important; color:var(--text)!important;
+  background:radial-gradient(ellipse at 12% 0%,rgba(63,126,151,.11),transparent 34%),
+             radial-gradient(ellipse at 95% 24%,rgba(57,100,139,.08),transparent 28%),var(--bg)!important;
+  transition:background .35s ease,color .35s ease; }
+body,a,button,input { font-family:'Manrope',sans-serif; }
+.eyebrow,.section-kicker,.section-count,.category-label,.project-number,
+.visual-label,.stack span,.footer,.stat strong,.filter-note {
+  font-family:'DM Mono',monospace!important;
+}
+.page-wrap { width:min(1600px,calc(100% - 7vw)); margin:0 auto; padding:74px 0 100px; }
+.hero h1,.page-wrap h1,.page-wrap h2,.page-wrap h3 { color:var(--text); }
+.hero h1 { font-family:'Manrope',sans-serif; font-weight:800; }
+.intro,.section-heading p,.description,.card-copy p { color:var(--muted); }
+/* The same fixed navigation used by index.html and competitions.html. */
+.portfolio-navbar { background:color-mix(in srgb,var(--bg) 88%,transparent)!important;
+  backdrop-filter:blur(18px); border-bottom:1px solid var(--line); padding:11px 0!important; z-index:1000; }
+.portfolio-navbar .container { width:min(1600px,calc(100% - 7vw)); max-width:none; padding-left:0; padding-right:0; }
+.portfolio-navbar .navbar-brand { color:var(--text)!important; font:800 1rem 'Manrope',sans-serif; letter-spacing:.1em; }
+.portfolio-navbar .brand-mark { width:32px;height:32px;display:inline-grid;place-items:center;border:1px solid var(--accent);border-radius:9px;margin-right:8px;color:var(--accent);font-size:1.05rem; }
+.portfolio-navbar .accent { color:var(--accent); }
+.portfolio-navbar .nav-link { display:flex;align-items:center;gap:4px;color:var(--muted)!important;
+  font:700 12px 'Manrope',sans-serif;padding:10px 12px!important;border-radius:8px;transition:color .2s,background .2s; }
+.portfolio-navbar .nav-link:hover,.portfolio-navbar .nav-link.active { color:var(--accent)!important;background:color-mix(in srgb,var(--accent) 9%,transparent); }
+.portfolio-navbar .theme-toggle { width:39px;height:39px;border:1px solid var(--line);border-radius:50%;background:var(--panel);color:var(--accent);display:grid;place-items:center; }
+.portfolio-navbar .theme-toggle:hover { border-color:var(--accent);box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 10%,transparent); }
+.portfolio-navbar .nav-cta,.portfolio-navbar .btn-accent { display:inline-flex;align-items:center;justify-content:center;
+  padding:11px 17px!important;border:1px solid var(--accent)!important;border-radius:9px!important;
+  background:var(--accent)!important;color:#07131a!important;font:800 12px 'Manrope',sans-serif!important;
+  box-shadow:0 8px 28px color-mix(in srgb,var(--accent) 20%,transparent); }
+.portfolio-navbar .nav-cta:hover { background:var(--text)!important;border-color:var(--text)!important;color:var(--bg)!important; }
+.portfolio-navbar .navbar-toggler { color:var(--text);border:1px solid var(--line);padding:7px 10px; }
+.portfolio-navbar .navbar-toggler:focus { box-shadow:none; }
+.portfolio-navbar .dropdown-menu { background:var(--panel);border:1px solid var(--line); }
+.portfolio-navbar .dropdown-item { color:var(--text);font-size:12px; }
+.portfolio-navbar .dropdown-item:hover { background:color-mix(in srgb,var(--accent) 12%,var(--panel));color:var(--accent); }
+body { padding-top:76px!important; }
+/* Project cards: consistent inset spacing, readable text and balanced controls. */
+.project-card { background:linear-gradient(145deg,color-mix(in srgb,var(--panel) 96%,#203754),var(--panel))!important;
+  border:1px solid var(--line)!important; border-radius:16px; }
+.project-card>.card-body { display:flex;flex-direction:column;flex:1;min-width:0;padding:22px 21px 20px!important;gap:0; }
+.project-card .card-topline { margin:0 0 12px; }
+.project-card .project-title { color:var(--text)!important;font:800 16px/1.4 'Manrope',sans-serif;margin:0 0 13px; }
+.project-card .stack { gap:7px;margin:0 0 15px; }
+.project-card .stack span { background:color-mix(in srgb,var(--bg) 48%,transparent);color:var(--muted);border-color:var(--line);font-size:10px;padding:6px 8px; }
+.project-card .description { color:var(--muted)!important;font:500 12px/1.75 'Manrope',sans-serif;margin:0 0 20px; }
+.project-card .card-actions { display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:auto; }
+.project-card .action-btn { min-height:40px;padding:9px 10px;border:1px solid var(--line);border-radius:9px;color:var(--text);font:800 11px 'Manrope',sans-serif;text-decoration:none; }
+.project-card .action-btn.live { color:var(--accent);border-color:color-mix(in srgb,var(--accent) 42%,var(--line)); }
+.project-card .action-btn:hover { background:color-mix(in srgb,var(--accent) 9%,var(--panel));border-color:var(--accent); }
+.project-card .category-label { color:var(--accent);font-size:10px; }
+.project-card .project-number { color:var(--muted); }
+/* Certificate cards keep their original image/gallery functionality. */
+.certificate-card { background:linear-gradient(145deg,color-mix(in srgb,var(--panel) 97%,#203754),var(--panel))!important;
+  border:1px solid var(--line)!important;border-radius:16px; }
+.certificate-card .card-copy { padding:17px 17px 19px!important; }
+.certificate-card .card-copy h3 { color:var(--text)!important;font:800 14px/1.5 'Manrope',sans-serif; }
+.certificate-card .card-copy p,.certificate-card .card-copy small { color:var(--muted)!important;font-family:'Manrope',sans-serif; }
+.certificate-card .certificate-preview { background:var(--bg2); }
+.section-head h2,.section-heading h2,#collectionTitle { color:var(--text)!important;font-family:'Manrope',sans-serif;font-weight:800; }
+/* Theme-aware toolbar and filters. */
+.toolbar,.filter-shell { background:color-mix(in srgb,var(--panel) 92%,transparent)!important;border-color:var(--line)!important;box-shadow:var(--shadow); }
+.filter-btn,.tab { color:var(--muted);font-family:'Manrope',sans-serif; }
+.filter-btn.active,.tab.active { background:var(--accent)!important;border-color:var(--accent)!important;color:#07131a!important; }
+.meta-chip,.stat { background:color-mix(in srgb,var(--panel) 85%,transparent)!important;border-color:var(--line)!important;color:var(--muted); }
+[data-theme="light"] .portfolio-navbar { background:rgba(246,248,252,.9)!important; }
+[data-theme="light"] .project-card { background:linear-gradient(145deg,#fff,#f3f7fb)!important; }
+[data-theme="light"] .project-card .stack span { background:#f1f5fa;color:#536176; }
+[data-theme="light"] .certificate-card { background:#fff!important; }
+[data-theme="light"] .certificate-card .certificate-preview { background:#eef3f8; }
+@media(max-width:991.98px) {
+  .portfolio-navbar .container { width:calc(100% - 32px); }
+  .portfolio-navbar .navbar-collapse { padding:12px 0 8px; }
+  .portfolio-navbar .navbar-nav { align-items:stretch!important; }
+  .portfolio-navbar .nav-link { padding:10px 12px!important; }
+  .portfolio-navbar .nav-item { margin:2px 0!important; }
+  .portfolio-navbar .nav-cta { display:inline-flex;margin:5px 0; }
+}
+@media(max-width:720px) {
+  .page-wrap { width:calc(100% - 30px);padding-top:48px; }
+  .project-card>.card-body { padding:16px!important; }
+}
+
+</style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top portfolio-navbar">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><span class="brand-mark">S</span> SAG<span class="accent">NIK</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#portfolioNav" aria-controls="portfolioNav" aria-expanded="false" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
+    <div class="collapse navbar-collapse" id="portfolioNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+        <li class="nav-item"><a class="nav-link" href="index.html"><i class="fa-solid fa-house me-1"></i>Home</a></li><li class="nav-item"><a class="nav-link" href="competitions.html"><i class="fa-solid fa-trophy me-1"></i>Competitions</a></li><li class="nav-item"><a class="nav-link" href="certificates.html"><i class="fa-solid fa-certificate me-1"></i>Certificates</a></li><li class="nav-item"><a class="nav-link active" href="projects.html" aria-current="page"><i class="fa-solid fa-code me-1"></i>Projects</a></li>
+        
+          <li class="nav-item dropdown section-menu-mobile d-lg-none">
+            <a class="nav-link dropdown-toggle" href="#" id="sectionMenuToggle" role="button" data-bs-toggle="dropdown" aria-expanded="false">Page sections</a>
+            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="sectionMenuToggle">
+              <li><a class="dropdown-item" href="index.html#about">About</a></li>
+              <li><a class="dropdown-item" href="index.html#education">Education</a></li>
+              <li><a class="dropdown-item" href="index.html#skills">Skills</a></li>
+              <li><a class="dropdown-item" href="index.html#experience">Experience</a></li>
+              <li><a class="dropdown-item" href="index.html#research">Research</a></li>
+              <li><a class="dropdown-item" href="index.html#credentials">Milestones & Certificates</a></li>
+              <li><a class="dropdown-item" href="index.html#contact">Contact</a></li>
+            </ul>
+          </li>
+        <li class="nav-item ms-lg-1"><button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle light and dark mode"><i class="fa-solid fa-sun"></i></button></li>
+        <li class="nav-item ms-lg-1"><a class="btn btn-sm btn-accent nav-cta" href="assets/Sagnik_Paul_CV.pdf" target="_blank" rel="noopener">My CV <i class="fa-solid fa-arrow-up-right-from-square ms-1"></i></a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<main class="page-wrap">
+<section class="hero"><div class="eyebrow">Selected work · Ideas into products</div><h1>Things I've <span>built.</span></h1>
+<p class="intro">A collection of projects across artificial intelligence, machine learning, data analytics and web development — built to explore ideas, solve problems and turn concepts into working experiences.</p>
+<div class="hero-meta"><div class="meta-chip"><strong id="projectTotal">22</strong> projects</div><div class="meta-chip"><strong>06</strong> focus areas</div><div class="meta-chip"><strong>2024 — 2026</strong> building & learning</div></div></section>
+<section class="toolbar"><div class="filters" id="filters">
+<button class="filter-btn active" data-filter="all">All projects</button><button class="filter-btn" data-filter="AI & Data Intelligence">AI &amp; Data</button><button class="filter-btn" data-filter="AI & Machine Learning">Machine Learning</button><button class="filter-btn" data-filter="Data Science & Analytics">Analytics</button><button class="filter-btn" data-filter="Full-Stack & Web Applications">Full-stack</button><button class="filter-btn" data-filter="Frontend & Web Experiences">Frontend</button><button class="filter-btn" data-filter="Developer Foundations">Foundations</button></div>
+<label class="search-wrap"><span class="search-icon">⌕</span><input id="projectSearch" type="search" placeholder="Search projects or tech..." aria-label="Search projects"></label></section>
+<div id="projectSections"></div><div class="empty-state" id="emptyState">No projects match that search. Try another project name or technology.</div>
+<footer class="footer"><span>© <span id="year"></span> Sagnik Paul · Project archive</span><span>Built with curiosity and code.</span></footer></main>
+<script>
+/* PROJECT DATA:
+   Project-specific icons replace image previews.
+   Both buttons currently point to each GitHub repository. Replace live with a demo URL later.
+*/
+const projects=[{"title": "Smart Dashboard Generator", "category": "AI & Data Intelligence", "description": "A flexible business intelligence dashboard that turns uploaded CSV files into structured insights. It profiles columns, identifies dataset patterns, calculates relevant KPIs, and creates interactive Chart.js visualizations. Gemini generates concise business summaries, while a natural-language question interface runs validated Pandas operations locally for filtering, grouping, comparisons, rankings, and missing-value analysis.", "stack": ["Python", "Django", "Pandas", "NumPy", "Chart.js", "Bootstrap", "Gemini API"], "repo": "smart-dashboard-generator", "live": null, "image": "", "icon": "📊"}, {"title": "DhanSetu — NSE Intelligent Investor", "category": "AI & Data Intelligence", "description": "An intelligent NSE research and portfolio platform that brings market signals, risk analysis, and technical insights into one workspace. It scans corporate filings, insider activity, and bulk or block deals, then uses LSTM anomaly scoring to filter noise. Its portfolio optimizer combines Markowitz methods with predicted returns, while pattern analysis and backtesting support informed investigation.", "stack": ["Python", "FastAPI", "TensorFlow / Keras", "Pandas", "SciPy", "JavaScript"], "repo": "DhanSetu---NSE-Intelligent-Investor", "live": null, "image": "", "icon": "📈"}, {"title": "Sahayak AI", "category": "AI & Data Intelligence", "description": "A location-aware service-matching platform that connects people who need a service with nearby people who can provide it. Customers choose the service they require and specify a preferred location; providers define the areas and services they can offer. The platform matches demand with suitable nearby providers, helping users discover workers they can contact or hire.", "stack": ["AI / ML", "Python", "Web Technologies"], "repo": "sahayak_ai", "live": null, "image": "", "icon": "🤝"}, {"title": "VitaGuard AI", "category": "AI & Data Intelligence", "description": "A digital health and wellbeing platform designed primarily to support mental health through interactive guidance and accessible assistance. Users can engage with a chatbot, take part in guided sessions, and receive supportive suggestions based on their concerns. The platform also includes an image-based skin-condition detection feature, bringing mental wellbeing support and basic health-related tools together.", "stack": ["HTML", "CSS", "JavaScript", "Healthcare Technology"], "repo": "VitaGuard_AI", "live": null, "image": "", "icon": "🧠"}, {"title": "CodeSathi — AI for Bharat", "category": "AI & Data Intelligence", "description": "An AI-powered coding assistant that helps users understand, debug, and improve source code. Upload a code file to identify its programming language, inspect errors, and receive explanations of the complete program or selected sections. It can suggest improvements and translate code into another programming language while aiming to preserve the original logic and functionality.", "stack": ["HTML", "CSS", "JavaScript", "AI Integration"], "repo": "CodeSathi-AI-For-Bharat-LAGAN", "live": null, "image": "", "icon": "⌨️"}, {"title": "Fruit Classifier", "category": "AI & Machine Learning", "description": "An image-based fruit classification application that accepts a picture as input and uses a trained machine-learning model to identify the fruit shown. It predicts the fruit class and presents the corresponding category, turning a visual sample into an understandable result. The project explores image preprocessing, model training, and prediction as a practical computer-vision workflow.", "stack": ["Python", "Machine Learning", "Image Classification"], "repo": "fruit-classifier", "live": null, "image": "", "icon": "🍎"}, {"title": "Text Sentiment Analysis Tool", "category": "AI & Machine Learning", "description": "A natural-language processing tool that examines a supplied statement or block of text and predicts the sentiment expressed in it. It uses trained text-analysis models to classify content into sentiment categories such as positive, negative, or neutral, helping users understand the overall tone of written language. The project includes the supporting model and evaluation workflow.", "stack": ["Python", "NLP", "Scikit-learn", "Machine Learning"], "repo": "textsentiment-analysis-tool", "live": null, "image": "", "icon": "💬"}, {"title": "Movie Recommendation System", "category": "AI & Machine Learning", "description": "A personalized movie recommendation project that suggests titles based on user choices, selections, and patterns of similarity between movies. It uses data-driven recommendation techniques to compare relevant movie information and surface options aligned with a viewer’s interests. The goal is to make discovering what to watch easier than browsing an undifferentiated catalogue.", "stack": ["Python", "Machine Learning", "Recommendation Systems"], "repo": "movie-recom-system", "live": null, "image": "", "icon": "🎬"}, {"title": "Stock Price Predictor", "category": "AI & Machine Learning", "description": "A machine-learning project that uses historical stock-market data supplied through CSV files to study price behaviour and forecast possible movement. The data is prepared and processed before being used to train predictive models. Based on learned patterns, the application estimates future prices and presents model-generated indications that can support further market analysis.", "stack": ["Python", "Pandas", "NumPy", "Machine Learning"], "repo": "stock-price-predictor", "live": null, "image": "", "icon": "📉"}, {"title": "Emotion Detector", "category": "AI & Machine Learning", "description": "A real-time facial emotion detection application that continuously processes camera video, detects a visible face, and estimates the emotion expressed through facial features. Its output updates dynamically as expressions change, showing categories such as happy or angry. The project also tracks changes over time through an emotion graph, making the changing predictions easier to observe.", "stack": ["Python", "Machine Learning", "Computer Vision"], "repo": "Emotion-Detector", "live": null, "image": "", "icon": "😊"}, {"title": "SupeRR Selector — Pressure Analytics", "category": "Data Science & Analytics", "description": "A cricket analytics dashboard studying IPL and T20I ball-by-ball data from 2022 onward to identify players who perform strongly in high-pressure situations. It estimates match leverage, compares contributions with similar match contexts, adjusts for opposition strength, and considers sample size and consistency. Historical statistics inform the analysis, with batter and bowler rankings, pressure uplift, reliability summaries, and methodology reporting.", "stack": ["Python", "Pandas", "Data Analytics", "Statistical Modelling"], "repo": "superrr-selector-pressure-analytics", "live": null, "image": "", "icon": "🏏"}, {"title": "ReachInbox — Hiring Assignment", "category": "Full-Stack & Web Applications", "description": "An email workflow automation project focused on helping users manage outreach more efficiently. It brings email-related workflows into a streamlined interface, supporting the organization and handling of communication tasks. The assignment explores how repetitive email operations can be structured and automated, reducing manual effort while making outreach activity easier to manage and review.", "stack": ["Web Development", "JavaScript", "See repository for full stack"], "repo": "ReachInbox-Hiring-Assignment", "live": null, "image": "", "icon": "📨"}, {"title": "Connectly — Social Media", "category": "Full-Stack & Web Applications", "description": "A social networking platform where users can create personal accounts, manage their profiles, and share content with others. Members can create and edit posts, browse posts from the community, and communicate through chat. The project brings common social-media interactions into one application, with an emphasis on personal spaces, content sharing, and user-to-user connection.", "stack": ["Web Development", "JavaScript", "Backend Development"], "repo": "CodeAlpha_connectly-social-media", "live": null, "image": "", "icon": "🌐"}, {"title": "CodeAlpha E-Commerce", "category": "Full-Stack & Web Applications", "description": "An online shopping website that presents products in a browsable catalogue and supports a familiar purchasing journey. Users can explore listed items, select products they want, save favourites to a wishlist, and add chosen products to a cart. The shopping flow also covers placing an order, reviewing the payable amount, and viewing delivery-related details.", "stack": ["HTML", "CSS", "JavaScript", "Web Development"], "repo": "CodeAlpha_e-commerce", "live": null, "image": "", "icon": "🛍️"}, {"title": "QUIRKZY", "category": "Frontend & Web Experiences", "description": "A branded landing-page website created to present QUIRKZY and its identity through a focused front-end experience. The page introduces the brand, showcases its products and offerings, and provides sections about the brand and its founders. The project emphasizes visual hierarchy, coherent colour choices, polished layouts, and a clear user experience for visitors exploring the brand.", "stack": ["HTML", "CSS", "JavaScript"], "repo": "QUIRKZY-website", "live": null, "image": "", "icon": "✦"}, {"title": "Glamora", "category": "Frontend & Web Experiences", "description": "A beauty and personal-care product showcase designed around a curated online-store experience. Glamora organizes glamour and women’s beauty-related items into clear sections so visitors can browse product collections and explore offerings with ease. The project focuses on presenting products attractively through a consistent visual identity, thoughtful categorization, and a user-friendly front-end shopping interface.", "stack": ["HTML", "CSS", "JavaScript"], "repo": "Glamora", "live": null, "image": "", "icon": "💄"}, {"title": "Mess Premier League", "category": "Frontend & Web Experiences", "description": "An official website for a cricket tournament and its associated club, bringing tournament information together in one place. Visitors can explore the club, events, competitions, tournament history, timelines, and member-related details. The website acts as a central information hub, helping participants and visitors follow activities and understand the tournament’s organization and journey.", "stack": ["HTML", "CSS", "JavaScript"], "repo": "Mess-Premier-League", "live": null, "image": "", "icon": "🏆"}, {"title": "Priceless Memories", "category": "Frontend & Web Experiences", "description": "A virtual tourism project that presents India’s states and union territories as destinations to explore online. It introduces places to visit, heritage landmarks, cultural attractions, and notable experiences across regions, helping visitors discover the diversity of the country. The project aims to make destination exploration more engaging through an organized digital presentation of each region.", "stack": ["HTML", "CSS", "JavaScript"], "repo": "Priceless-Memories", "live": null, "image": "", "icon": "🗺️"}, {"title": "Enhanced Consumer App", "category": "Full-Stack & Web Applications", "description": "A consumer-focused application designed to make everyday product and service interactions clearer and more convenient. It presents consumer-oriented information and useful statistics in an accessible format, helping users understand available options and make choices around their needs. The project centres on improving the overall consumer experience through a more organized, informative, and approachable digital interface.", "stack": ["Web Development", "JavaScript", "Application Development"], "repo": "enhancedconsumerapp", "live": null, "image": "", "icon": "🛒"}, {"title": "Smart Campus Wellness", "category": "Full-Stack & Web Applications", "description": "A student-wellbeing platform designed to help campus learners build healthier routines and maintain a better balance between academics and personal life. It supports planning through schedules, timetables, and assignment organization, while encouraging consistent habits and manageable daily goals. The project acts as a digital guide for students seeking structure, productivity, and overall campus wellness.", "stack": ["Web Development", "JavaScript", "Wellness Technology"], "repo": "Smart-Campus-Wellness-", "live": null, "image": "", "icon": "🌱"}, {"title": "School Website", "category": "Frontend & Web Experiences", "description": "An informational website that presents a school’s identity, environment, and institutional details through a structured online presence. Visitors can learn about the school’s motto, rules, achievements, staff, student community, and infrastructure. The project brings important school information into an accessible web format, helping parents, students, and visitors understand the institution and its values.", "stack": ["HTML", "CSS", "JavaScript"], "repo": "School-website", "live": null, "image": "", "icon": "🏫"}, {"title": "Python Programming Practice", "category": "Developer Foundations", "description": "A practical collection of Python exercises and programs covering core programming concepts and problem-solving. Topics include fundamentals, conditional statements, loops, functions, strings, lists, tuples, dictionaries, arrays, searching and sorting, and data structures such as stacks. It also includes text and binary file handling, CSV processing, database connectivity, CRUD operations, and SQL practice.", "stack": ["Python", "CSV", "SQL", "File Handling"], "repo": "python-programming-practice", "live": null, "image": "", "icon": "🐍"}];
+const icons={"AI & Data Intelligence":"✦","AI & Machine Learning":"⌘","Data Science & Analytics":"▥","Full-Stack & Web Applications":"▣","Frontend & Web Experiences":"◈","Developer Foundations":"{ }"};
+const sections=[
+{name:"AI & Data Intelligence",kicker:"01 / intelligent systems",subtitle:"AI-enabled applications and data-driven decision support."},
+{name:"AI & Machine Learning",kicker:"02 / applied machine learning",subtitle:"Predictive models, classification, NLP and recommendation experiments."},
+{name:"Data Science & Analytics",kicker:"03 / data & performance",subtitle:"Analytical systems that turn raw data into interpretable insights."},
+{name:"Full-Stack & Web Applications",kicker:"04 / connected applications",subtitle:"Application workflows, platforms and full-stack product experiences."},
+{name:"Frontend & Web Experiences",kicker:"05 / interface & experience",subtitle:"Websites and interfaces focused on usability and visual presentation."},
+{name:"Developer Foundations",kicker:"06 / continuous learning",subtitle:"Programming practice, core concepts and problem-solving foundations."}];
+const githubIcon='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 .1.7 2.13 3.42 1.62.1-.73.39-1.23.7-1.51-2.5-.28-5.13-1.25-5.13-5.56 0-1.23.44-2.24 1.16-3.03-.12-.28-.5-1.44.11-3 0 0 .95-.3 3.08 1.16a10.7 10.7 0 0 1 5.6 0c2.13-1.45 3.08-1.16 3.08-1.16.61 1.56.23 2.72.11 3 .72.79 1.16 1.8 1.16 3.03 0 4.32-2.64 5.27-5.15 5.55.4.35.75 1.03.75 2.08v3.08c0 .3.2.65.78.54A11.2 11.2 0 0 0 12 .8Z"/></svg>';
+const externalIcon='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3h7v7M10 14 21 3"/><path d="M19 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h6"/></svg>';
+const root=document.getElementById('projectSections'),empty=document.getElementById('emptyState'),search=document.getElementById('projectSearch');let active='all';
+document.getElementById('projectTotal').textContent=projects.length;document.getElementById('year').textContent=new Date().getFullYear();
+function cardFor(p,i){
+const card=document.createElement('article');card.className='project-card';card.style.animationDelay=(Math.min(i%8,7)*45)+'ms';
+const visual=document.createElement('div');visual.className='project-visual';
+const inner=document.createElement('div');inner.className='visual-inner';
+inner.innerHTML='<span class="visual-icon" aria-hidden="true">'+(p.icon||icons[p.category]||'◈')+'</span><span class="visual-label">Project / '+String(p.number).padStart(2,'0')+'</span>';visual.append(inner);
+const body=document.createElement('div');body.className='card-body';const top=document.createElement('div');top.className='card-topline';const cat=document.createElement('span');cat.className='category-label';cat.textContent=p.category;const num=document.createElement('span');num.className='project-number';num.textContent=String(p.number).padStart(2,'0');top.append(cat,num);
+const h=document.createElement('h3');h.className='project-title';h.textContent=p.title;const stack=document.createElement('div');stack.className='stack';p.stack.forEach(t=>{const s=document.createElement('span');s.textContent=t;stack.append(s)});
+const desc=document.createElement('p');desc.className='description';desc.textContent=p.description;const actions=document.createElement('div');actions.className='card-actions';
+const repo=document.createElement('a');repo.className='action-btn';repo.href=p.github;repo.target='_blank';repo.rel='noopener noreferrer';repo.innerHTML=githubIcon+'<span>GitHub</span>';
+const live=document.createElement('a');live.className='action-btn live';live.href=p.live||p.github;live.target='_blank';live.rel='noopener noreferrer';live.innerHTML=externalIcon+'<span>'+(p.live?'Live Preview':'Live · GitHub')+'</span>';
+actions.append(repo,live);body.append(top,h,stack,desc,actions);card.append(visual,body);return card}
+function render(){const q=search.value.trim().toLowerCase();root.innerHTML='';let total=0;sections.forEach(s=>{if(active!=='all'&&active!==s.name)return;const list=projects.filter(p=>p.category===s.name&&(!q||[p.title,p.description,p.category,...p.stack].join(' ').toLowerCase().includes(q)));if(!list.length)return;total+=list.length;
+const section=document.createElement('section');section.className='project-section';const head=document.createElement('div');head.className='section-heading';const copy=document.createElement('div');const kicker=document.createElement('div');kicker.className='section-kicker';kicker.textContent=s.kicker;const h=document.createElement('h2');h.textContent=s.name;const sub=document.createElement('p');sub.textContent=s.subtitle;copy.append(kicker,h,sub);const count=document.createElement('div');count.className='section-count';count.textContent=String(list.length).padStart(2,'0')+' PROJECT'+(list.length===1?'':'S');head.append(copy,count);
+const grid=document.createElement('div');grid.className='project-grid';list.forEach((p,i)=>grid.append(cardFor(p,i)));section.append(head,grid);root.append(section)});empty.style.display=total?'none':'block'}
+document.getElementById('filters').addEventListener('click',e=>{const b=e.target.closest('.filter-btn');if(!b)return;active=b.dataset.filter;document.querySelectorAll('.filter-btn').forEach(x=>x.classList.toggle('active',x===b));render()});search.addEventListener('input',render);
+projects.forEach((p,i)=>{p.number=i+1;p.github='https://github.com/PMsagnikpaul/'+p.repo;p.image=p.image||''});render();
+</script>
+<script>
+const portfolioThemeRoot=document.documentElement,portfolioThemeBtn=document.getElementById('themeToggle');
+const portfolioThemeSaved=localStorage.getItem('sagnik-theme');if(portfolioThemeSaved)portfolioThemeRoot.dataset.theme=portfolioThemeSaved;
+function syncPortfolioThemeIcon(){if(portfolioThemeBtn)portfolioThemeBtn.innerHTML=portfolioThemeRoot.dataset.theme==='dark'?'<i class="fa-solid fa-sun"></i>':'<i class="fa-solid fa-moon"></i>'}
+syncPortfolioThemeIcon();
+portfolioThemeBtn?.addEventListener('click',()=>{portfolioThemeRoot.dataset.theme=portfolioThemeRoot.dataset.theme==='dark'?'light':'dark';localStorage.setItem('sagnik-theme',portfolioThemeRoot.dataset.theme);syncPortfolioThemeIcon()});
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body></html>

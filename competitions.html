@@ -1,0 +1,748 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sagnik Paul's hackathon and competition journey with Team LAGAN, 2024–2026.">
+  <meta name="theme-color" content="#090d18">
+  <title>Sagnik Paul | Portfolio</title>
+
+  <!-- Typography and icon library used by the main portfolio -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+
+  <!-- All page-specific CSS is included in this file. -->
+  <style>
+
+:root{--bg:#090d18;--bg2:#0e1423;--panel:#121b2d;--text:#f2f5fb;--muted:#9aa7bc;--line:rgba(151,174,211,.16);--accent:#75f0d0;--accent2:#8b8cff;--shadow:0 24px 70px rgba(0,0,0,.26)}
+[data-theme="light"]{--bg:#f6f8fc;--bg2:#edf1f8;--panel:#fff;--text:#101827;--muted:#59677d;--line:rgba(35,55,85,.14);--accent:#087f72;--accent2:#595bdc;--shadow:0 24px 60px rgba(31,52,87,.10)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope,sans-serif;overflow-x:hidden;transition:background .35s,color .35s}
+.noise{position:fixed;inset:0;pointer-events:none;z-index:10;opacity:.035;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E")}
+.scroll-progress{height:3px;position:fixed;z-index:1001;top:0;left:0;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+.navbar{background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(18px);border-bottom:1px solid var(--line);padding:14px 0}
+.navbar .container-fluid{padding-left:3.2vw;padding-right:3.2vw}
+.navbar-brand{font-weight:800;letter-spacing:.1em;color:var(--text)!important;font-size:1rem}
+.brand-mark{display:inline-grid;place-items:center;width:30px;height:30px;border:1px solid var(--accent);border-radius:9px;margin-right:8px;color:var(--accent);font-size:1.1rem}
+.accent{color:var(--accent)}
+.nav-link{color:var(--muted);font-size:.78rem;font-weight:700}
+.nav-link:hover{color:var(--accent)}
+.theme-toggle{border:1px solid var(--line);background:var(--panel);color:var(--accent);width:39px;height:39px;border-radius:50%}
+.navbar-toggler{color:var(--text);border-color:var(--line)}
+.navbar-toggler:focus{box-shadow:none}
+.btn{border-radius:9px;padding:12px 19px;font-weight:800;font-size:.83rem}
+.btn-accent{background:var(--accent);color:#07131a;border:1px solid var(--accent);box-shadow:0 8px 28px color-mix(in srgb,var(--accent) 20%,transparent)}
+.btn-accent:hover{transform:translateY(-3px);background:var(--text);color:var(--bg);border-color:var(--text)}
+.btn-ghost{border:1px solid var(--line);color:var(--text)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:70px 70px;mask-image:linear-gradient(to bottom,black,transparent 90%);opacity:.23}
+.orb{position:absolute;border-radius:50%;filter:blur(2px);pointer-events:none}
+.orb-one{width:460px;height:460px;background:radial-gradient(circle,color-mix(in srgb,var(--accent2) 18%,transparent),transparent 68%);top:5%;right:-10%}
+.orb-two{width:400px;height:400px;background:radial-gradient(circle,color-mix(in srgb,var(--accent) 13%,transparent),transparent 70%);bottom:-20%;left:-15%}
+.competition-hero{min-height:590px;position:relative;overflow:hidden;padding:145px 0 75px;background:var(--bg)}
+.competition-hero .container-fluid{position:relative;z-index:1;padding-left:5vw;padding-right:5vw}
+.competition-hero-copy{max-width:1000px;position:relative;z-index:1}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--line);padding:9px 13px;border-radius:50px;color:var(--muted);margin-bottom:27px;font:500 .69rem "DM Mono",monospace;letter-spacing:.13em}
+.pulse-dot{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 5px color-mix(in srgb,var(--accent) 14%,transparent)}
+.section-index{font-family:"DM Mono",monospace;letter-spacing:.16em;color:var(--accent);font-size:.72rem}
+.competition-hero h1{font-size:clamp(3.5rem,8vw,7.2rem);line-height:.98;letter-spacing:-.075em;font-weight:800;margin:12px 0 24px;color:var(--text)}
+.gradient-text{background:linear-gradient(110deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-description{font-size:clamp(1rem,1.5vw,1.18rem);line-height:1.9;color:var(--muted);max-width:800px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.hero-stats{display:flex;gap:clamp(24px,5vw,65px);margin-top:48px}
+.hero-stats div{display:flex;flex-direction:column;gap:5px}
+.hero-stats strong{font-size:1.7rem;letter-spacing:-.04em;color:var(--text)}
+.hero-stats span,.hero-bottom{font:500 .65rem "DM Mono",monospace;letter-spacing:.16em;color:var(--muted)}
+.hero-bottom{position:absolute;bottom:22px;left:5vw;right:5vw;display:flex;justify-content:space-between}
+.journey-section{padding:95px 0 110px;background:var(--bg2);position:relative}
+.journey-section>.container-fluid{padding-left:3.2vw;padding-right:3.2vw}
+.section-heading{margin:0 0 52px 4.8vw;max-width:900px}
+.section-heading h2{font-size:clamp(2.3rem,5vw,4.5rem);font-weight:800;letter-spacing:-.065em;color:var(--text);margin:12px 0}
+.section-subtitle{color:var(--muted);font-size:1rem}
+.timeline{position:relative;display:flex;flex-direction:column;gap:27px;width:100%}
+.timeline:before{content:"";position:absolute;top:18px;bottom:24px;left:15px;width:1px;background:linear-gradient(var(--accent),var(--accent2),var(--line));opacity:.65}
+.event-row{display:grid;grid-template-columns:32px minmax(0,1fr);gap:22px;position:relative;width:100%}
+.event-rail{position:relative;display:flex;justify-content:center}
+.event-dot{width:13px;height:13px;margin-top:27px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 7px color-mix(in srgb,var(--accent) 14%,transparent),0 0 22px color-mix(in srgb,var(--accent) 35%,transparent);z-index:1}
+.event-card{width:100%;min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px 24px 21px;box-shadow:var(--shadow);position:relative;overflow:hidden;transition:transform .5s cubic-bezier(.2,.75,.2,1),border-color .35s,box-shadow .4s}
+.event-card:before{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,transparent 20%,color-mix(in srgb,var(--accent) 8%,transparent),transparent 78%);transform:translateX(-120%);transition:transform .85s ease}
+.event-card:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--accent) 42%,var(--line));box-shadow:0 25px 65px rgba(0,0,0,.16)}
+.event-card:hover:before{transform:translateX(120%)}
+.event-card.reveal{opacity:0;transform:translateY(24px) scale(.99);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.75,.2,1),border-color .35s,box-shadow .4s}
+.event-card.reveal.visible{opacity:1;transform:translateY(0) scale(1)}
+.event-gallery{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;margin-bottom:20px;position:relative;z-index:1}
+.photo-tile{aspect-ratio:1/1;min-width:0;padding:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:linear-gradient(145deg,color-mix(in srgb,var(--accent) 10%,var(--panel)),var(--bg2));position:relative;cursor:zoom-in;transition:transform .35s,border-color .3s,box-shadow .3s}
+.photo-tile:hover{transform:translateY(-4px) scale(1.025);border-color:var(--accent);box-shadow:0 12px 25px rgba(0,0,0,.18)}
+.photo-tile img{width:100%;height:100%;object-fit:cover;display:block;opacity:0;transition:transform .5s,opacity .25s}
+.photo-tile:hover img{transform:scale(1.08)}
+.photo-placeholder{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;color:var(--muted);font:500 .63rem "DM Mono",monospace;letter-spacing:.05em;text-align:center;padding:4px}
+.photo-placeholder i{font-size:1.25rem;color:var(--accent);opacity:.8}
+.photo-tile.has-image .photo-placeholder{display:none}
+.photo-tile.has-image img{opacity:1}
+.event-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;position:relative;z-index:1}
+.event-kicker{font:500 .65rem "DM Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:7px}
+.event-heading h3{font-size:clamp(1.2rem,2vw,1.55rem);font-weight:800;letter-spacing:-.035em;margin:0;color:var(--text)}
+.event-number{font:500 .72rem "DM Mono",monospace;color:var(--muted);white-space:nowrap}
+.event-meta{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0 15px;position:relative;z-index:1}
+.event-pill{display:flex;align-items:center;gap:9px;min-width:0;border:1px solid color-mix(in srgb,var(--accent) 32%,var(--line));border-radius:9px;padding:10px 12px;color:var(--text);background:color-mix(in srgb,var(--accent) 7%,var(--panel));font-size:.76rem;line-height:1.45;transition:background .25s,border-color .25s,transform .25s}
+.event-pill:hover{background:color-mix(in srgb,var(--accent) 13%,var(--panel));border-color:var(--accent);transform:translateY(-2px)}
+.event-pill i{color:var(--accent);flex:0 0 auto}
+.event-description{font-size:.91rem;line-height:1.85;color:var(--muted);margin:0;max-width:1300px;position:relative;z-index:1}
+.project-line{margin-top:14px;padding-top:13px;border-top:1px solid var(--line);font-size:.84rem;color:var(--muted);position:relative;z-index:1}
+.project-line strong{color:var(--text);font-weight:800}
+.timeline-end{display:flex;align-items:center;gap:12px;margin:32px 0 0 4px;padding-left:49px;color:var(--accent);font:500 .67rem "DM Mono",monospace;letter-spacing:.16em}
+.timeline-end-dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 6px color-mix(in srgb,var(--accent) 14%,transparent)}
+.competition-footer{background:var(--bg);border-top:1px solid var(--line);padding:28px 0}
+.competition-footer .container-fluid{padding-left:3.2vw;padding-right:3.2vw}
+.competition-footer .navbar-brand{font-size:.9rem}
+.competition-footer span{font-size:.78rem;color:var(--muted)}
+.footer-back{color:var(--accent);font-size:.78rem;font-weight:800;text-decoration:none}
+.footer-back:hover{color:var(--text)}
+.gallery-lightbox{position:fixed;inset:0;z-index:2000;background:rgba(3,7,15,.96);backdrop-filter:blur(14px);display:flex;align-items:center;justify-content:center;padding:55px 80px;opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+.gallery-lightbox.open{opacity:1;visibility:visible}
+.gallery-lightbox figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:14px;max-width:100%;max-height:100%}
+.gallery-lightbox img{max-width:min(86vw,1400px);max-height:78vh;object-fit:contain;border-radius:13px;box-shadow:0 25px 90px rgba(0,0,0,.5)}
+.gallery-lightbox figcaption{font-size:.82rem;color:#eaf0fa;text-align:center}
+.gallery-close,.gallery-nav{position:absolute;display:grid;place-items:center;width:45px;height:45px;border:1px solid rgba(255,255,255,.25);border-radius:50%;background:rgba(255,255,255,.09);color:#fff;cursor:pointer;transition:background .2s,transform .2s}
+.gallery-close:hover,.gallery-nav:hover{background:var(--accent);color:#06121a;transform:scale(1.06)}
+.gallery-close{right:24px;top:22px;font-size:1.2rem}
+.gallery-nav{top:50%;font-size:1rem}
+.gallery-prev{left:22px}.gallery-next{right:22px}
+@media(max-width:900px){.event-gallery{grid-template-columns:repeat(5,minmax(0,1fr))}.competition-hero{min-height:560px}.event-meta{grid-template-columns:1fr 1fr}.event-pill.result{grid-column:1/-1}}
+@media(max-width:600px){.competition-hero{padding:120px 0 85px;min-height:auto}.competition-hero .hero-bottom{display:none}.hero-stats{gap:22px;flex-wrap:wrap}.hero-stats strong{font-size:1.35rem}.journey-section{padding:75px 0}.section-heading{margin-left:2vw;margin-bottom:35px}.journey-section>.container-fluid{padding-left:3vw;padding-right:3vw}.timeline{gap:18px}.event-row{grid-template-columns:22px minmax(0,1fr);gap:12px}.timeline:before{left:10px}.event-dot{width:11px;height:11px}.event-card{padding:15px;border-radius:14px}.event-gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-bottom:16px}.event-heading{gap:8px}.event-number{font-size:.62rem}.event-meta{grid-template-columns:1fr;gap:7px}.event-pill.result{grid-column:auto}.event-pill{font-size:.69rem;padding:8px 9px}.event-description{font-size:.84rem}.gallery-lightbox{padding:60px 14px}.gallery-lightbox img{max-width:94vw;max-height:72vh}.gallery-prev{left:8px;top:auto;bottom:18px}.gallery-next{right:8px;top:auto;bottom:18px}.gallery-close{right:13px;top:13px}.timeline-end{padding-left:34px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important;animation:none!important}.event-card.reveal{opacity:1;transform:none}}
+
+  
+/* Unified portfolio navigation */
+.portfolio-navbar{background:rgba(8,14,25,.88)!important;backdrop-filter:blur(18px);border-bottom:1px solid var(--line,rgba(137,164,199,.19));padding:11px 0;z-index:100}
+.portfolio-navbar .navbar-brand{font-family:Manrope,Inter,sans-serif;font-weight:800;letter-spacing:.1em;color:var(--text,#edf3fb)!important;font-size:1rem}
+.portfolio-navbar .brand-mark{display:inline-grid;place-items:center;width:32px;height:32px;border:1px solid var(--accent,#68e8cb);border-radius:9px;margin-right:8px;color:var(--accent,#68e8cb);font-size:1.05rem}
+.portfolio-navbar .accent{color:var(--accent,#68e8cb)}
+.portfolio-navbar .nav-link{display:flex;align-items:center;gap:4px;color:var(--muted,#98a8bd)!important;font:700 12px Manrope,Inter,sans-serif;padding:10px 12px!important;border-radius:8px;transition:color .2s,background .2s}
+.portfolio-navbar .nav-link:hover,.portfolio-navbar .nav-link.active{color:var(--accent,#68e8cb)!important;background:rgba(104,232,203,.07)}
+.portfolio-navbar .theme-toggle{border:1px solid var(--line,rgba(137,164,199,.19));background:var(--panel,#121b2d);color:var(--accent,#68e8cb);width:37px;height:37px;border-radius:50%}
+.portfolio-navbar .navbar-toggler{color:var(--text,#edf3fb);border-color:var(--line,rgba(137,164,199,.19))}
+.portfolio-navbar .navbar-toggler:focus{box-shadow:none}
+.portfolio-navbar .dropdown-menu{background:var(--panel,#121b2d);border:1px solid var(--line,rgba(137,164,199,.19));box-shadow:0 14px 35px rgba(0,0,0,.25)}
+.portfolio-navbar .dropdown-item{color:var(--text,#edf3fb);font-size:12px;padding:9px 14px}
+.portfolio-navbar .dropdown-item:hover{background:rgba(104,232,203,.1);color:var(--accent,#68e8cb)}
+@media(max-width:991.98px){.portfolio-navbar .navbar-collapse{padding:12px 0 8px}.portfolio-navbar .navbar-nav{align-items:stretch!important}.portfolio-navbar .nav-link{padding:10px 12px!important}.portfolio-navbar .nav-item{margin:2px 0!important}.portfolio-navbar .nav-cta{display:inline-block;margin:5px 0}}
+</style>
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  
+<nav class="navbar navbar-expand-lg fixed-top portfolio-navbar">
+  <div class="container">
+    <a class="navbar-brand" href="index.html"><span class="brand-mark">S</span> SAG<span class="accent">NIK</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#portfolioNav" aria-controls="portfolioNav" aria-expanded="false" aria-label="Toggle navigation"><i class="fa-solid fa-bars"></i></button>
+    <div class="collapse navbar-collapse" id="portfolioNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+        <li class="nav-item"><a class="nav-link" href="index.html"><i class="fa-solid fa-house me-1"></i>Home</a></li><li class="nav-item"><a class="nav-link active" href="competitions.html" aria-current="page"><i class="fa-solid fa-trophy me-1"></i>Competitions</a></li><li class="nav-item"><a class="nav-link" href="certificates.html"><i class="fa-solid fa-certificate me-1"></i>Certificates</a></li><li class="nav-item"><a class="nav-link" href="projects.html"><i class="fa-solid fa-code me-1"></i>Projects</a></li>
+        
+          <li class="nav-item dropdown section-menu-mobile d-lg-none">
+            <a class="nav-link dropdown-toggle" href="#" id="sectionMenuToggle" role="button" data-bs-toggle="dropdown" aria-expanded="false">Page sections</a>
+            <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="sectionMenuToggle">
+              <li><a class="dropdown-item" href="index.html#about">About</a></li>
+              <li><a class="dropdown-item" href="index.html#education">Education</a></li>
+              <li><a class="dropdown-item" href="index.html#skills">Skills</a></li>
+              <li><a class="dropdown-item" href="index.html#experience">Experience</a></li>
+              <li><a class="dropdown-item" href="index.html#research">Research</a></li>
+              <li><a class="dropdown-item" href="index.html#credentials">Milestones & Certificates</a></li>
+              <li><a class="dropdown-item" href="index.html#contact">Contact</a></li>
+            </ul>
+          </li>
+        <li class="nav-item ms-lg-1"><button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle light and dark mode"><i class="fa-solid fa-sun"></i></button></li>
+        <li class="nav-item ms-lg-1"><a class="btn btn-sm btn-accent nav-cta" href="assets/Sagnik_Paul_CV.pdf" target="_blank" rel="noopener">My CV <i class="fa-solid fa-arrow-up-right-from-square ms-1"></i></a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+  <main>
+    <section class="competition-hero">
+      <div class="hero-grid"></div><div class="orb orb-one"></div><div class="orb orb-two"></div>
+      <div class="container-fluid">
+        <div class="competition-hero-copy">
+          <span class="eyebrow"><span class="pulse-dot"></span> TEAM LAGAN · 2024 — 2026</span>
+          <p class="section-index">THE JOURNEY SO FAR</p>
+          <h1>Competitions<span class="gradient-text">.</span></h1>
+          <p class="hero-description">Ideas turned into prototypes, late-night builds, bold pitches and lessons that shaped the journey. A timeline of the hackathons and competitions that Team LAGAN and I have been part of.</p>
+          <div class="hero-actions">
+            <a class="btn btn-accent" href="#journey">Explore the journey <i class="fa-solid fa-arrow-down ms-2"></i></a>
+            <a class="btn btn-ghost" href="index.html"><i class="fa-solid fa-house me-2"></i>Back to portfolio</a>
+          </div>
+          <div class="hero-stats" id="highlights">
+            <div><strong>19</strong><span>EVENTS</span></div>
+            <div><strong>106</strong><span>PHOTO SLOTS</span></div>
+            <div><strong>2024–26</strong><span>YEARS OF BUILDING</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-bottom"><span>KOLKATA, INDIA</span><span>SCROLL TO EXPLORE <i class="fa-solid fa-arrow-down ms-2"></i></span><span>TEAM LAGAN · ALWAYS BUILDING</span></div>
+    </section>
+
+    <section class="journey-section" id="journey">
+      <div class="container-fluid">
+        <div class="section-heading">
+          <p class="section-index">01 / THE TIMELINE</p>
+          <h2>Every event. <span class="gradient-text">Every lesson.</span></h2>
+          <p class="section-subtitle">Newest experiences first — scroll down to travel back to where it all began.</p>
+        </div>
+        <div class="timeline" id="competitionTimeline"></div>
+        <div class="timeline-end"><span class="timeline-end-dot"></span><span>THE JOURNEY CONTINUES</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="competition-footer">
+    <div class="container-fluid d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
+      <a class="navbar-brand" href="index.html"><span class="brand-mark">S</span> SAG<span class="accent">NIK</span></a>
+      <span>Built with curiosity, collaboration and Team LAGAN.</span>
+      <a href="index.html" class="footer-back">Return to portfolio <i class="fa-solid fa-arrow-up-right-from-square ms-1"></i></a>
+    </div>
+  </footer>
+
+  <!-- Full-screen image viewer. It opens only for images that successfully load. -->
+  <div class="gallery-lightbox" id="galleryLightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Competition photo gallery">
+    <button class="gallery-close" id="galleryClose" type="button" aria-label="Close enlarged image"><i class="fa-solid fa-xmark"></i></button>
+    <button class="gallery-nav gallery-prev" id="galleryPrev" type="button" aria-label="Previous image"><i class="fa-solid fa-chevron-left"></i></button>
+    <figure><img id="galleryImage" src="" alt=""><figcaption id="galleryCaption"></figcaption></figure>
+    <button class="gallery-nav gallery-next" id="galleryNext" type="button" aria-label="Next image"><i class="fa-solid fa-chevron-right"></i></button>
+  </div>
+
+  <!-- ==========================================================
+       ALL COMPETITION CONTENT + IMAGE FILE NAMES ARE EDITABLE HERE
+       To replace a photo, put it in the competition-images folder
+       and edit its path in the "images" array for that event.
+       There are 106 photo slots across the 19 events.
+       ========================================================== -->
+  <script type="application/json" id="eventData">
+[
+  {
+    "slug": "build-it-2026",
+    "title": "Build It",
+    "date": "9 July 2026",
+    "sort": "2026-07-09",
+    "organizer": "CSE Department · IIC Cell, RCCIIT",
+    "result": "Finalist · Business Pitching",
+    "project": "Project presentation (title not specified)",
+    "count": 1,
+    "kind": "Business pitching",
+    "description": "A final-round business pitching opportunity hosted by the CSE Department and IIC Cell at RCCIIT. We presented our project and discussed its concept and potential.",
+    "images": [
+      "competition-images/build-it-2026-01.jpeg"
+    ]
+  },
+  {
+    "slug": "hackolution-2026",
+    "title": "Hackolution 2026",
+    "date": "8–9 May 2026",
+    "sort": "2026-05-08",
+    "organizer": "IEM College",
+    "result": "36-hour hackathon · Final participation",
+    "project": "FinTech Stock-Market Intelligence Solution",
+    "count": 7,
+    "kind": "Overnight hackathon",
+    "description": "We returned to a 36-hour overnight hackathon with a fintech project focused on stock-market insights, analysis and suggestions. Feedback from the judges helped us identify new directions and improve our problem-solving approach.",
+    "images": [
+      "competition-images/hackolution20261.jpg",
+      "competition-images/hackolution2026.jpg",
+      "competition-images/hackolution20262.jpg",
+      "competition-images/1hackolution2026.jpg",
+      "competition-images/2hackolution2026.jpg",
+      "competition-images/3hackolution2026.jpg",
+      "competition-images/4hackolution2026.jpg"
+    ]
+  },
+  {
+    "slug": "biznez-plan-2026",
+    "title": "BIZNEZ Plan · Srijan 2026",
+    "date": "12 April 2026",
+    "sort": "2026-04-12",
+    "organizer": "Jadavpur University",
+    "result": "Top 10 finalists",
+    "project": "Agricultural Crop Advisory System",
+    "count": 5,
+    "kind": "Business pitching",
+    "description": "We reached the Top 10 and pitched the business potential of our agricultural crop advisory solution, explaining its features, practical value and opportunities for sustainable agriculture.",
+    "images": [
+      "competition-images/sagnikBiznezplan26_page-0001.jpg",
+      "competition-images/3Biznezplan2026.jpg",
+      "competition-images/1Biznezplan2026.jpg",
+      "competition-images/2Biznezplan2026.jpg",
+      "competition-images/4Biznezplan2026.jpg"
+    ]
+  },
+  {
+    "slug": "diversion-2026",
+    "title": "Diversion 2026",
+    "date": "28 February – 1 March 2026",
+    "sort": "2026-02-28",
+    "organizer": "IEM College",
+    "result": "Finalist · 36-hour hackathon",
+    "project": "Psychological Mind-Wellness Platform",
+    "count": 6,
+    "kind": "Overnight hackathon",
+    "description": "After a long gap, we returned to an overnight hackathon and took our psychological mind-wellness project through the finals. The 36-hour experience brought intense collaboration, iteration and learning.",
+    "images": [
+      "competition-images/4diversion.jpg",
+      "competition-images/6diversion.jpg",
+      "competition-images/5diversion.jpg",
+      "competition-images/3diversion.jpg",
+      "competition-images/2diversion.jpg",
+      "competition-images/1diversion.jpg"
+    ]
+  },
+  {
+    "slug": "idp-conference-2026",
+    "title": "IDP International Conference",
+    "date": "14 February 2026",
+    "sort": "2026-02-14",
+    "organizer": "The Park Hotel, Kolkata",
+    "result": "Conference participation",
+    "project": "Knowledge and exposure experience",
+    "count": 2,
+    "kind": "International conference",
+    "description": "We attended the international conference at The Park Hotel, Kolkata, to listen, learn and gain exposure to discussions around international affairs and broader perspectives.",
+    "images": [
+      "competition-images/idp1.jpg",
+      "competition-images/idp2.jpg"
+    ]
+  },
+  {
+    "slug": "hult-prize-2026",
+    "title": "Hult Prize On-Campus Program 2026",
+    "date": "9 January 2026",
+    "sort": "2026-01-09",
+    "organizer": "Hult Prize · On-Campus Program",
+    "result": "Extraordinary Special Mention",
+    "project": "Agricultural Assistance & Crop Advisory Project",
+    "count": 5,
+    "kind": "Social impact · Sustainability",
+    "description": "We presented our agricultural assistance and crop advisory solution as a sustainable development idea aligned with the United Nations Sustainable Development Goals, and received an Extraordinary Special Mention.",
+    "images": [
+      "competition-images/hult prize.png",
+      "competition-images/hult2.jpg",
+      "competition-images/hult4.jpg",
+      "competition-images/hult3.jpg",
+      "competition-images/hult1.jpg"
+    ]
+  },
+  {
+    "slug": "sih-internals-2025",
+    "title": "Smart India Hackathon Internals 2025",
+    "date": "18 September 2025",
+    "sort": "2025-09-18",
+    "organizer": "RCCIIT",
+    "result": "Cleared college internal selection",
+    "project": "All-in-One Tourism Platform + Agricultural Assistance Solution",
+    "count": 5,
+    "kind": "Government hackathon · Internal round",
+    "description": "We pitched two solutions: our all-in-one tourism platform and an agricultural assistance project. Both presentations went well and we cleared the college internal round, although we did not progress to the national finals. It was still a valuable experience in preparing for a major national-level hackathon.",
+    "images": [
+      "competition-images/2025sih3.jpg",
+      "competition-images/SIH Certificates_2025.jpg",
+      "competition-images/2025sih1.jpg",
+      "competition-images/2025sih4.jpg",
+      "competition-images/2025sih2.jpg"
+    ]
+  },
+  {
+    "slug": "sustainovation-2025",
+    "title": "Sustainovation 2025",
+    "date": "2025 · Finals at Amity University, Noida (exact date not specified)",
+    "sort": "2025-09-01",
+    "organizer": "INTIN · Amity University, Noida",
+    "result": "Top 30 teams nationally · 5th place in Soil Track",
+    "project": "Soil-focused sustainability solution",
+    "count": 14,
+    "kind": "All-India hackathon · Out-of-state finals",
+    "description": "A major breakthrough for Team LAGAN. We were selected among the Top 30 teams across India and secured 5th place in the Soil Track. It was our first out-of-state hackathon: we travelled to Amity University, Noida, built and pitched our solution, and connected with founders and industry leaders. INTIN supported our travel and accommodation, making this milestone especially memorable for the team.",
+    "images": [
+      "competition-images/sustain13.jpg",
+      "competition-images/sustain14.jpg",
+      "competition-images/sustain4.jpg",
+      "competition-images/sustain1.jpeg",
+      "competition-images/sustain3.jpeg",
+      "competition-images/sustain2.jpeg",
+      "competition-images/sustain5.jpg",
+      "competition-images/sustain6.jpg",
+      "competition-images/sustain7.jpg",
+      "competition-images/sustain8.jpg",
+      "competition-images/sustain9.jpg",
+      "competition-images/sustain10.jpg",
+      "competition-images/sustain11.jpg",
+      "competition-images/sustain12.jpg"
+    ]
+  },
+  {
+    "slug": "ignitathon-2025",
+    "title": "Ignitathon 2025",
+    "date": "27 August 2025",
+    "sort": "2025-08-27",
+    "organizer": "IgniteX Club · RCCIIT",
+    "result": "4th position",
+    "project": "Business pitch (project title not specified)",
+    "count": 6,
+    "kind": "Month-long hackathon",
+    "description": "A month-long competition with multiple online rounds covering idea submission, idea pitching and business pitching, followed by a cross-team debate and an offline final business pitch. We secured fourth position after progressing through the multi-stage format.",
+    "images": [
+      "competition-images/ignite1.jpg",
+      "competition-images/ignite5.jpg",
+      "competition-images/ignite6.jpg",
+      "competition-images/ignite2.jpg",
+      "competition-images/ignite3.jpg",
+      "competition-images/ignite4.jpg"
+    ]
+  },
+  {
+    "slug": "diagnoeasy-2025",
+    "title": "DiagnoEasy Healthcare",
+    "date": "7 August 2025",
+    "sort": "2025-08-07",
+    "organizer": "Private company · RCCIIT",
+    "result": "Final-round idea pitching",
+    "project": "Accessible Healthcare Solution for Elderly People",
+    "count": 2,
+    "kind": "Healthcare · Idea pitching",
+    "description": "This competition focused on making healthcare more accessible for elderly people. We presented our idea in the final round, exploring ways to make healthcare support easier to access for older adults.",
+    "images": [
+      "competition-images/buro1.jpg",
+      "competition-images/buro2.jpg"
+    ]
+  },
+  {
+    "slug": "hexafalls-2025",
+    "title": "Hexafalls 2025",
+    "date": "28–29 June 2025",
+    "sort": "2025-06-28",
+    "organizer": "JIS University, Agarpara",
+    "result": "Selected for the finals",
+    "project": "Upgraded All-in-One Health Tracker & Advisor App",
+    "count": 7,
+    "kind": "Overnight hackathon",
+    "description": "We qualified for the finals with an upgraded version of our all-in-one health tracker and advisor app. It was another valuable overnight hackathon that gave us time to build, test and present the improved solution.",
+    "images": [
+      "competition-images/hexafall7.jpg",
+      "competition-images/hexafall1.jpg",
+      "competition-images/hexafall2.jpg",
+      "competition-images/hexafall3.jpg",
+      "competition-images/hexafall4.jpg",
+      "competition-images/hexafall5.jpg",
+      "competition-images/hexafall6.jpg"
+    ]
+  },
+  {
+    "slug": "hackolution-2025",
+    "title": "Hackolution 2025",
+    "date": "26–27 June 2025",
+    "sort": "2025-06-26",
+    "organizer": "IEM College",
+    "result": "24-hour hackathon participation",
+    "project": "All-in-One Tourism & Travel Platform",
+    "count": 5,
+    "kind": "Overnight hackathon",
+    "description": "We spent 24 hours developing our tourism platform, adding features, addressing problems and learning through feedback. The event gave us a chance to work in an intense environment at a reputed technology-focused institution.",
+    "images": [
+      "competition-images/sagnikpaul_hackolution.png",
+      "competition-images/2025hackolution1.jpg",
+      "competition-images/2025hackolution2.jpg",
+      "competition-images/2025hackolution3.jpg",
+      "competition-images/2025hackolution4.jpg"
+    ]
+  },
+  {
+    "slug": "smart-bengal-finals-2025",
+    "title": "Smart Bengal Hackathon 2025 · State Finals",
+    "date": "2–3 May 2025",
+    "sort": "2025-05-02",
+    "organizer": "Government of West Bengal initiative",
+    "result": "6th position · Top 80 finalist teams",
+    "project": "All-in-One Tourism & Travel Planning Platform",
+    "count": 10,
+    "kind": "State-level government hackathon · 36-hour finals",
+    "description": "A landmark achievement for Team LAGAN. After progressing through the earlier selection stages, we competed in the 36-hour state-level finals. More than 1,000 teams had participated and 80 teams reached the final stage; we secured 6th position. Representing our work at this scale was a defining moment for the team.",
+    "images": [
+      "competition-images/6th_SBHS_S188_page-0001.jpg",
+      "competition-images/SBH Congratulations.png",
+      "competition-images/sbh5.jpg",
+      "competition-images/sbh6.jpg",
+      "competition-images/sbh4.jpg",
+      "competition-images/sbh7.jpg",
+      "competition-images/sbh8.jpg",
+      "competition-images/sbh3.jpg",
+      "competition-images/sbh2.jpg",
+      "competition-images/sbh1.jpg"
+    ]
+  },
+  {
+    "slug": "biznez-plan-2025",
+    "title": "BIZNEZ Plan · Srijan 2025",
+    "date": "18 April 2025 · Awards on 20 April 2025",
+    "sort": "2025-04-18",
+    "organizer": "Jadavpur University · Srijan 2025",
+    "result": "3rd position",
+    "project": "All-in-One Tourism & Travel Platform",
+    "count": 5,
+    "kind": "Business pitching",
+    "description": "We pitched the business model and potential of our all-in-one tourism platform at the annual tech fest of Jadavpur University. Competing alongside strong teams from well-known colleges and securing third position was a prestigious experience and a valuable opportunity for exposure.",
+    "images": [
+      "competition-images/JU Biznez Plan.jpeg",
+      "competition-images/2025biznezplan3.jpg",
+      "competition-images/2025biznezplan1.jpg",
+      "competition-images/2025biznezplan4.jpg",
+      "competition-images/2025biznezplan2.jpg"
+    ]
+  },
+  {
+    "slug": "hack-o-nit-2025",
+    "title": "Hack-O-NIT 2025",
+    "date": "20–21 March 2025",
+    "sort": "2025-03-20",
+    "organizer": "Narula Institute of Technology, Agarpara",
+    "result": "8th position · Finalist",
+    "project": "All-in-One Tourism Platform",
+    "count": 7,
+    "kind": "36-hour overnight hackathon",
+    "description": "Our first overnight hackathon: 36 hours of building, debugging and improving our solution through the day and night. Working closely as a team, collaborating and networking made it a memorable first experience. We finished in eighth position.",
+    "images": [
+      "competition-images/narula certf.jpeg",
+      "competition-images/Nit6.jpg",
+      "competition-images/Nit5.jpg",
+      "competition-images/Nit4.jpg",
+      "competition-images/Nit3.jpg",
+      "competition-images/Nit2.jpg",
+      "competition-images/Nit1.jpg"
+    ]
+  },
+  {
+    "slug": "minds-eye-2025",
+    "title": "Mind’s Eye · TechTrix 2025",
+    "date": "6 March 2025 · Awards on 26 March 2025",
+    "sort": "2025-03-06",
+    "organizer": "RCCIIT · TechTrix 2025",
+    "result": "2nd prize",
+    "project": "All-in-One Tourism & Travel Platform",
+    "count": 6,
+    "kind": "Business pitching",
+    "description": "We presented the features, business model and growth potential of our tourism platform in this business pitching competition. Competing against other teams and securing second position at our college’s annual tech fest was a rewarding milestone.",
+    "images": [
+      "competition-images/MIND EYE.png",
+      "competition-images/mind5.jpg",
+      "competition-images/mind4.jpg",
+      "competition-images/mind2.jpg",
+      "competition-images/mind3.jpg",
+      "competition-images/mind1.jpg"
+    ]
+  },
+  {
+    "slug": "smart-bengal-internals-2025",
+    "title": "Smart Bengal Hackathon Internals 2025",
+    "date": "27 February 2025",
+    "sort": "2025-02-27",
+    "organizer": "RCCIIT",
+    "result": "Selected for the finals",
+    "project": "All-in-One Tourism & Travel Planning Software",
+    "count": 5,
+    "kind": "Hackathon · Internal selection",
+    "description": "We pitched our all-in-one tourism and travel-planning software and were selected for the finals. The experience helped us communicate the product vision, explain its features and strengthen our approach to travel-focused problem solving.",
+    "images": [
+      "competition-images/sbh int.jpg",
+      "competition-images/sbhint2.jpg",
+      "competition-images/sbhint1.jpg",
+      "competition-images/sbhint3.jpg",
+      "competition-images/sbhint4.jpg"
+    ]
+  },
+  {
+    "slug": "igniters-tank-2024",
+    "title": "Igniters Tank 2024",
+    "date": "19 November 2024 · Awards on 29 November 2024",
+    "sort": "2024-11-19",
+    "organizer": "IgniteX Club · RCCIIT",
+    "result": "2nd prize",
+    "project": "All-in-One Health Tracker & Advisory App",
+    "count": 6,
+    "kind": "Business pitching",
+    "description": "Our first business pitching competition, where we presented our health tracking and advisory app beyond its technical features—covering revenue streams, monetisation, marketing and business potential. Winning second prize made the experience especially memorable and helped us understand how to communicate a product as a business.",
+    "images": [
+      "competition-images/SP igniters 2nd.png",
+      "competition-images/igtank1.jpg",
+      "competition-images/igtank2.jpg",
+      "competition-images/igtank3.jpg",
+      "competition-images/igtank4.jpg",
+      "competition-images/SP igniters part.png"
+    ]
+  },
+  {
+    "slug": "sih-internals-2024",
+    "title": "Smart India Hackathon Internals 2024",
+    "date": "6 September 2024",
+    "sort": "2024-09-06",
+    "organizer": "RCCIIT",
+    "result": "First hackathon experience · Participation",
+    "project": "All-in-One Health App · Health Tracker & Advisor",
+    "count": 2,
+    "kind": "College internal hackathon",
+    "description": "This was the beginning of Team LAGAN’s competition journey. As second-year students, we were nervous presenting for the first time, handling cross-questions and explaining our idea. We learned how to structure a pitch, respond clearly and work through the pressure. It was a challenging first step—and the start of many more.",
+    "images": [
+      "competition-images/SIH_2024_page-0001.jpg",
+      "competition-images/sih2024.jpg"
+    ]
+  }
+]
+  </script>
+
+  <!-- All page JavaScript is included in this file. -->
+  <script>
+
+const events = JSON.parse(document.getElementById('eventData').textContent);
+const timeline = document.getElementById('competitionTimeline');
+const escapeHTML = value => String(value).replace(/[&<>"']/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const sortedEvents = [...events].sort((a,b) => b.sort.localeCompare(a.sort));
+
+timeline.innerHTML = sortedEvents.map((event,index) => {
+  const gallery = event.images.map((src,i) => {
+    const number = String(i+1).padStart(2,'0');
+    return `<button class="photo-tile" type="button" data-src="${escapeHTML(src)}" data-caption="${escapeHTML(event.title)} · Photo ${number}" aria-label="Open ${escapeHTML(event.title)} photo ${number}">
+      <img src="${escapeHTML(src)}" alt="${escapeHTML(event.title)} — photo ${number}" loading="${index === 0 && i === 0 ? 'eager' : 'lazy'}" decoding="async">
+      <span class="photo-placeholder"><i class="fa-regular fa-image"></i><span>ADD PHOTO ${number}</span></span>
+    </button>`;
+  }).join('');
+  return `<article class="event-row">
+    <div class="event-rail"><span class="event-dot"></span></div>
+    <div class="event-card reveal">
+      <div class="event-gallery">${gallery}</div>
+      <div class="event-heading">
+        <div><div class="event-kicker">${escapeHTML(event.kind)}</div><h3>${escapeHTML(event.title)}</h3></div>
+        <span class="event-number">${String(index+1).padStart(2,'0')} / ${String(sortedEvents.length).padStart(2,'0')}</span>
+      </div>
+      <div class="event-meta">
+        <span class="event-pill"><i class="fa-regular fa-calendar"></i><span>${escapeHTML(event.date)}</span></span>
+        <span class="event-pill"><i class="fa-regular fa-building"></i><span>${escapeHTML(event.organizer)}</span></span>
+        <span class="event-pill"><i class="fa-solid fa-trophy"></i><span>${escapeHTML(event.result)}</span></span>
+      </div>
+      <p class="event-description">${escapeHTML(event.description)}</p>
+      <div class="project-line"><strong>Project:</strong> ${escapeHTML(event.project)}</div>
+    </div>
+  </article>`;
+}).join('');
+
+// Theme is shared with the main portfolio through the same localStorage key.
+const root = document.documentElement;
+const themeBtn = document.getElementById('themeToggle');
+const savedTheme = localStorage.getItem('sagnik-theme');
+if(savedTheme) root.dataset.theme = savedTheme;
+function syncThemeIcon(){
+  themeBtn.innerHTML = root.dataset.theme === 'dark' ? '<i class="fa-solid fa-sun"></i>' : '<i class="fa-solid fa-moon"></i>';
+}
+syncThemeIcon();
+themeBtn.addEventListener('click',()=>{
+  root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+  localStorage.setItem('sagnik-theme',root.dataset.theme);
+  syncThemeIcon();
+});
+
+// Scroll reveal animation.
+const revealObserver = new IntersectionObserver(entries => entries.forEach(entry => {
+  if(entry.isIntersecting){ entry.target.classList.add('visible'); revealObserver.unobserve(entry.target); }
+}),{threshold:.08});
+document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+// Show photo placeholders when an image file is not yet present; enable click only for loaded images.
+document.querySelectorAll('.photo-tile img').forEach(img => {
+  const tile = img.closest('.photo-tile');
+
+  function markLoaded() {
+    if (img.naturalWidth > 0) {
+      tile.classList.add('has-image');
+    }
+  }
+
+  img.addEventListener('load', markLoaded);
+
+  img.addEventListener('error', () => {
+    tile.classList.remove('has-image');
+    console.error('Image not found:', img.src);
+  });
+
+  // Handles images that loaded before the listener was attached.
+  if (img.complete) {
+    markLoaded();
+  }
+});
+
+const lightbox = document.getElementById('galleryLightbox');
+const lightboxImage = document.getElementById('galleryImage');
+const lightboxCaption = document.getElementById('galleryCaption');
+let galleryItems = [];
+let galleryIndex = 0;
+function showGalleryImage(){
+  const tile = galleryItems[galleryIndex];
+  if(!tile) return;
+  lightboxImage.src = tile.dataset.src;
+  lightboxImage.alt = tile.querySelector('img').alt;
+  lightboxCaption.textContent = tile.dataset.caption;
+}
+function openGallery(tile){
+  const card = tile.closest('.event-card');
+  galleryItems = [...card.querySelectorAll('.photo-tile.has-image')];
+  galleryIndex = galleryItems.indexOf(tile);
+  if(galleryIndex < 0) return;
+  showGalleryImage();
+  lightbox.classList.add('open');
+  lightbox.setAttribute('aria-hidden','false');
+  document.body.style.overflow='hidden';
+  document.getElementById('galleryClose').focus();
+}
+function closeGallery(){
+  lightbox.classList.remove('open');
+  lightbox.setAttribute('aria-hidden','true');
+  lightboxImage.src='';
+  document.body.style.overflow='';
+}
+timeline.addEventListener('click',event=>{
+  const tile = event.target.closest('.photo-tile');
+  if(tile && tile.classList.contains('has-image')) openGallery(tile);
+});
+document.getElementById('galleryClose').addEventListener('click',closeGallery);
+document.getElementById('galleryPrev').addEventListener('click',()=>{
+  if(!galleryItems.length)return;
+  galleryIndex=(galleryIndex-1+galleryItems.length)%galleryItems.length;
+  showGalleryImage();
+});
+document.getElementById('galleryNext').addEventListener('click',()=>{
+  if(!galleryItems.length)return;
+  galleryIndex=(galleryIndex+1)%galleryItems.length;
+  showGalleryImage();
+});
+lightbox.addEventListener('click',event=>{if(event.target===lightbox)closeGallery();});
+document.addEventListener('keydown',event=>{
+  if(!lightbox.classList.contains('open'))return;
+  if(event.key==='Escape')closeGallery();
+  if(event.key==='ArrowLeft')document.getElementById('galleryPrev').click();
+  if(event.key==='ArrowRight')document.getElementById('galleryNext').click();
+});
+
+// Scroll progress bar.
+const progress = document.getElementById('scrollProgress');
+window.addEventListener('scroll',()=>{
+  const max = document.documentElement.scrollHeight-window.innerHeight;
+  progress.style.width = `${max>0 ? window.scrollY/max*100 : 0}%`;
+},{passive:true});
+
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+
+</body>
+</html>
